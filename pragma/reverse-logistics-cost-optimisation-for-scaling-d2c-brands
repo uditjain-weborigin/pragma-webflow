@@ -2243,6 +2243,13 @@ a {color:inherit;} button,input {font:inherit;}
 </li>
 <li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-98">FAQs</a>
 <ul class="kb-sub-list">
+    <li><a href="#item-99">1. How should a D2C brand calculate reverse logistics cost?</a></li>
+    <li><a href="#item-101">2. When does return shipping optimisation justify its additional cost?</a></li>
+    <li><a href="#item-103">3. Should warehouse routing always choose the nearest hub?</a></li>
+    <li><a href="#item-105">4. How does cost modelling handle repeated failed pickups?</a></li>
+    <li><a href="#item-107">5. Does putting several return items under one AWB always save money?</a></li>
+    <li><a href="#item-109">6. When is a returnless refund worth considering?</a></li>
+    <li><a href="#item-111">7. Does Pragma RMS automatically verify defects from customer photos?</a></li>
 </ul>
 </li>
 </ul>
@@ -2334,6 +2341,13 @@ a {color:inherit;} button,input {font:inherit;}
 </li>
 <li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-98">FAQs</a>
 <ul class="kb-sub-list">
+    <li><a href="#item-99">1. How should a D2C brand calculate reverse logistics cost?</a></li>
+    <li><a href="#item-101">2. When does return shipping optimisation justify its additional cost?</a></li>
+    <li><a href="#item-103">3. Should warehouse routing always choose the nearest hub?</a></li>
+    <li><a href="#item-105">4. How does cost modelling handle repeated failed pickups?</a></li>
+    <li><a href="#item-107">5. Does putting several return items under one AWB always save money?</a></li>
+    <li><a href="#item-109">6. When is a returnless refund worth considering?</a></li>
+    <li><a href="#item-111">7. Does Pragma RMS automatically verify defects from customer photos?</a></li>
 </ul>
 </li>
 </ul>
