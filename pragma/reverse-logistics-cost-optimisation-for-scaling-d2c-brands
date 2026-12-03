@@ -2719,5 +2719,14 @@ a {color:inherit;} button,input {font:inherit;}
  .kb-highlight-footer {padding-left:0;padding-bottom:55px;}
 }
 </style>
+
+<style id="rl-mobile-cleanup">
+@media only screen and (max-width: 768px) {
+  .rl-mobile-sidebar, .kb-sidebar-right { display: none !important; }
+  .mobile-float-summary .float-summary-trigger { padding: 7px 3px !important; width: 18px !important; box-sizing: border-box; }
+  .mobile-float-summary .vertical-text { font-size: 9px !important; letter-spacing: 0 !important; line-height: 1 !important; }
+  .mobile-float-summary .float-summary-label { padding: 7px 3px !important; }
+}
+</style>
 </body>
 </html>
