@@ -1,5 +1,2284 @@
-<style> @font-face{font-family:'Satoshi';src:url('https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6293459f0e183225bf60608e_Satoshi-Medium.otf') format('opentype');font-weight:500;font-style:normal;font-display:swap;}@font-face{font-family:'Satoshi';src:url('https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6293459f7e3c95daa6b9954b_Satoshi-Regular.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap;}@font-face{font-family:'Satoshi';src:url('https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6293459fb71804f9547cb0b2_Satoshi-Bold.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap;}@font-face{font-family:'Satoshi';src:url('https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6293459f055998a4ff8daeb8_Satoshi-Black.otf') format('opentype');font-weight:900;font-style:normal;font-display:swap;}:root{--width-base:1220px;--white:#ffffff;--black:#000000;--black-bg:#0e161c;--text-blue:#021726;--blue:#2f75b8;--blue-100:#c5daff;--blue-200:#8eb3f2;--blue-300:#e2edff;--gray-100:#333333;--gray-200:#f1f1f1;--primary:#2871f0;--base-duration:all 0.3s;--font-family:'Satoshi',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--font-size-base:16px;--line-height-base:1.7;}*{box-sizing:border-box;margin:0;padding:0;}body{background:var(--white);font-family:var(--font-family);font-size:var(--font-size-base);line-height:var(--line-height-base);color:#000000;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}.centered{padding-right:calc((100% - var(--width-base)) / 2);padding-left:calc((100% - var(--width-base)) / 2);}@media only screen and (max-width:1268px){.centered{padding-right:24px;padding-left:24px;}}.icon-chevron-down{display:inline-block;width:8px;height:8px;border-right:2px solid #9ca3af;border-bottom:2px solid #9ca3af;transform:rotate(45deg);transition:transform 0.3s ease;vertical-align:middle;margin-left:6px;}.kb-mobile-toc-header.active .icon-chevron-down{transform:rotate(-135deg);}.kb-article-body h1{font-size:36px;font-weight:800;line-height:1.25;color:var(--black-bg);margin-top:10px;margin-bottom:24px;}.kb-article-body h4{font-size:18px;font-weight:700;line-height:1.4;color:var(--black-bg);margin-top:28px;margin-bottom:12px;}@media only screen and (max-width:768px){.kb-article-body h1{font-size:24px !important;margin-bottom:16px !important;}.kb-article-body h4{font-size:16px !important;margin-top:20px !important;margin-bottom:10px !important;}}.kb-separator{border:0;border-top:1px solid #e5e7eb;margin:0;width:100%;}.kb-article-container{padding:100px 0 80px;background-color:var(--white);}.kb-article-top{margin-bottom:24px;}.kb-article-top .breadcrumb-nav{justify-content:center;}.kb-article-top .breadcrumb-nav a,.kb-article-top .breadcrumb-nav .breadcrumb-sep{color:#000000 !important;}.kb-article-top .breadcrumb-nav a:hover{color:#2871f0 !important;}.kb-article-top .breadcrumb-nav .breadcrumb-current{color:#2871f0 !important;}.breadcrumb-nav,.breadcrumb{display:flex !important;align-items:center !important;justify-content:inherit;margin-bottom:24px !important;font-size:14px !important;font-weight:500 !important;color:#4b5563 !important;}.breadcrumb-nav a,.breadcrumb a,.breadcrumb li a{color:#2871f0 !important;text-decoration:none !important;display:inline !important;transition:color 0.2s;}.breadcrumb-nav a:hover,.breadcrumb a:hover,.breadcrumb li a:hover{text-decoration:underline !important;color:#2871f0 !important;}.breadcrumb-sep,.breadcrumb li + li::before{margin:0 6px !important;color:#9ca3af !important;font-size:11px !important;content:">";}.breadcrumb-current,.breadcrumb .active,.breadcrumb li:last-child,.breadcrumb li:last-child a{color:#2871f0 !important;font-weight:500 !important;}.breadcrumb ul{display:flex;align-items:center;}.breadcrumb li{display:flex;align-items:center;}.kb-article-layout{display:grid;grid-template-columns:260px 1fr 240px;gap:64px;max-width:1320px;margin:0 auto;align-items:start;}.kb-sidebar-left{position:sticky;top:100px;max-height:calc(100vh - 350px);display:flex;flex-direction:column;}.kb-contents-title{font-size:18px;font-weight:700;color:var(--black);margin-bottom:20px;}.kb-contents-list{list-style:none;padding:0;margin:0;overflow-y:auto;padding-right:8px;scrollbar-width:thin;scrollbar-color:#d1d5db transparent;}.kb-contents-list::-webkit-scrollbar{width:5px;}.kb-contents-list::-webkit-scrollbar-track{background:transparent;}.kb-contents-list::-webkit-scrollbar-thumb{background:#e5e7eb;border-radius:10px;}.kb-contents-list::-webkit-scrollbar-thumb:hover{background:#d1d5db;}.kb-contents-list > li{margin-bottom:4px;}.kb-contents-list > li > a{display:block;font-size:15px;font-weight:700;line-height:1.4;color:#111827;padding:10px 12px;border-radius:6px;text-decoration:none;transition:background-color 0.1s ease,color 0.1s ease;border:none !important;}.kb-contents-list > li > a:hover{background-color:#f3f4f6;}.kb-contents-list .kb-active-item > a,.kb-contents-list li a.active{color:#000 !important;background-color:#bfd6ff !important;border-radius:6px;border:none !important;}.kb-sub-list{list-style:none !important;padding-left:0 !important;margin-top:8px !important;margin-bottom:12px !important;}.kb-sub-list li{position:relative !important;padding-left:20px !important;margin-bottom:2px !important;display:block !important;}.kb-sub-list li::before{content:"•" !important;position:absolute !important;left:8px !important;top:8px !important;color:#111827 !important;font-weight:bold !important;z-index:1;}.kb-sub-list li a{display:block !important;font-size:14px !important;line-height:1.5 !important;color:#111827 !important;text-decoration:none !important;padding:6px 10px !important;border-radius:4px !important;transition:all 0.2s !important;}.kb-sub-list li a:hover{background-color:#f9fafb !important;}.kb-sub-list li a.active{background-color:#bfd6ff !important;font-weight:700 !important;}.kb-main-content{max-width:100%;overflow:hidden;}.kb-main-image-wrapper{margin-bottom:32px;border-radius:16px;overflow:hidden;}.kb-article-body h2{scroll-margin-top:100px;margin-top:48px;margin-bottom:20px;font-size:32px;font-weight:700;color:var(--black-bg);}.kb-article-body h3{scroll-margin-top:100px;margin-top:36px;margin-bottom:16px;font-size:24px;font-weight:600;color:var(--black-bg);}.kb-article-body p{margin-bottom:28px;color:#000000;line-height:1.7;font-size:16px;}.kb-body-link{text-decoration:underline;color:#2871f0;}.kb-body-link:focus,.kb-body-link:hover{text-decoration:none;}.kb-article-body ul{margin-bottom:28px;padding-left:0;}.kb-article-body li{margin-bottom:10px;color:#000000;line-height:1.4;font-size:16px;position:relative;padding-left:20px;}.kb-article-body li::before{position:absolute;content:"";top:7px;left:5px;display:inline-block;background-color:#000;border-radius:100%;width:5px;height:5px;}.kb-case-study-tag{display:none;}.follow-sec{text-align:center;display:flex;align-items:center;gap:16px;margin-top:32px;}.social-links{display:flex;gap:12px;}.social-link{width:40px;height:40px;border-radius:50%;background-color:#d9e8ff;display:inline-flex;justify-content:center;align-items:center;transition:background-color 0.2s ease;}@media (min-width:769px){.kb-text-highlight{background-color:#d9d9d9;padding:2px 4px;border-radius:2px;}.kb-case-study-tag{display:inline-flex;align-items:center;border:1px solid #2871f0;color:#2871f0;padding:4px 10px;border-radius:4px;font-size:14px;font-weight:500;text-decoration:none;margin-left:10px;margin-right:5px;position:relative;background:#fff;line-height:1;vertical-align:middle;white-space:nowrap;transition:all 0.2s ease;}.kb-case-study-tag:hover{background-color:#2871f0;color:#fff;}.kb-case-study-tag::before{content:"";position:absolute;left:-5px;top:50%;transform:translateY(-50%) rotate(45deg);width:8px;height:8px;background:#fff;border-left:1px solid #2871f0;border-bottom:1px solid #2871f0;transition:all 0.2s ease;}.kb-case-study-tag:hover::before{background:#2871f0;}}.kb-main-image-wrapper img{width:100%;height:auto;display:block;object-fit:cover;}.kb-instruction-steps{font-size:14px;line-height:1.6;color:var(--black);}.kb-instruction-steps p{margin-bottom:16px;font-weight:500;}.kb-instruction-steps ol{padding-left:16px;margin:0;}.kb-instruction-steps ol li{margin-bottom:8px;}.kb-sidebar-right{position:sticky;top:100px;}.kb-person-cta{background:var(--white);border-radius:12px;overflow:hidden;margin-bottom:24px;box-shadow:0 10px 30px rgba(0,0,0,0.08);cursor:pointer;width:100%;}.kb-person-cta .cta-button{font-size:14px;padding:15px 20px;margin-top:-2px;border-top-left-radius:0;border-top-right-radius:0;}.cta-button{color:#fff;text-align:center;background-color:#4273eb;border:2px solid #4273eb;border-radius:5px;margin-top:10px;padding:18px 40px;font-size:18px;font-weight:700;line-height:1.4;transition:all 0.3s;}.kb-person-image-wrapper{width:100%;position:relative;}.kb-person-image-wrapper:hover{opacity:0.9;}.kb-person-image-wrapper > img{width:100%;height:auto;object-fit:contain;display:block;}.kb-tags-container{display:flex;flex-wrap:wrap;gap:8px;}.kb-tag{display:inline-block;padding:8px 16px;background:#fff7ed;border:1px solid #ffedd5;border-radius:20px;font-size:12px;color:#9a3412;font-weight:600;text-decoration:none;transition:all 0.3s ease;cursor:pointer;}.kb-tag:hover{background:#ffedd5;transform:translateY(-1px);}.kb-tag.tag-green{background:#f0fdf4;color:#166534;border-color:#dcfce7;}.kb-tag.tag-green:hover{background:#dcfce7;}@media only screen and (max-width:1024px){.kb-article-layout{grid-template-columns:220px 1fr 220px;gap:32px;}}@media only screen and (max-width:768px){.kb-article-layout{grid-template-columns:1fr;gap:40px;}.kb-sidebar-left,.kb-sidebar-right{position:static;}.kb-sidebar-left{order:2;}.kb-main-content{order:1;}.kb-sidebar-right{order:3;}.follow-sec{margin-top:24px;}}.kb-highlight-box{background:linear-gradient(135deg,#eef5ff 0%,#dbeafe 50%,#c4ddff 100%);border-radius:16px;padding:32px 36px 65px 36px;margin:40px 0;position:relative;overflow:hidden;box-shadow:0 4px 20px rgba(40,113,240,0.07);}.kb-highlight-box::before{content:"";position:absolute;top:-8px;right:-8px;width:28px;height:28px;background-color:var(--primary);border-radius:50%;border:10px solid #ffffff;box-shadow:0 2px 6px rgba(40,113,240,0.2);}.kb-highlight-title{font-size:26px;font-weight:700;line-height:1.35;margin-top:0;margin-bottom:22px;color:#000;}.kb-highlight-title-light{color:#5e718d;font-weight:600;display:block;}.kb-highlight-title-dark{color:#0f172a;font-weight:800;display:block;}.kb-highlight-text{font-size:15px;line-height:1.68;color:#1e293b;margin-bottom:20px;}.kb-highlight-text p{margin-bottom:16px;color:#1e293b;line-height:1.68;}.kb-highlight-text p:last-child{margin-bottom:0;}.kb-highlight-footer{display:flex;justify-content:flex-end;align-items:center;gap:16px;width:100%;margin-top:20px;}.btn-light-blue{background-color:#c5daff;padding:10px 24px;font-weight:700;font-size:14px;cursor:pointer;position:absolute;bottom:0;left:0;border-top:12px solid #ffffff;border-right:12px solid #ffffff;border-top-right-radius:10px;color:#0f172a;display:inline-flex;align-items:center;letter-spacing:-0.01em;}.btn-outline-blue{background:#ffffff;color:#2871f0;padding:12px 26px;border-radius:8px;font-weight:700;font-size:15px;border:none;display:inline-flex;align-items:center;gap:10px;cursor:pointer;text-decoration:none !important;box-shadow:0 4px 14px rgba(0,0,0,0.06);transition:transform 0.2s ease,box-shadow 0.2s ease;}.btn-outline-blue:hover{background:#f8fafc;box-shadow:0 6px 18px rgba(40,113,240,0.16);transform:translateY(-1px);}.btn-outline-blue svg{stroke:#2871f0;transition:transform 0.2s ease;}.btn-outline-blue:hover svg{transform:translateX(2px);}.diag-title{text-align:center;font-size:18px;font-weight:700;margin-bottom:20px;color:var(--black-bg);}@media only screen and (max-width:1024px){.kb-mobile-toc{display:block !important;margin-bottom:24px;background:var(--white);border:1px solid #e5e7eb;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.05);transition:all 0.3s ease;}.kb-mobile-toc.is-sticky{position:fixed !important;top:70px !important;left:20px !important;right:20px !important;z-index:1001 !important;margin-bottom:0 !important;background:#ffffff !important;border:1px solid #e5e7eb !important;border-radius:12px !important;box-shadow:0 8px 24px rgba(0,0,0,0.12) !important;animation:kbSlideDown 0.3s ease-out;}@keyframes kbSlideDown{from{transform:translateY(-10px);opacity:0;}to{transform:translateY(0);opacity:1;}}.kb-mobile-toc-header{width:100%;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;background:none;border:none;font-size:16px;font-weight:600;color:#4b5563;cursor:pointer;}.kb-mobile-toc-header .icon-chevron-down{display:inline-block;width:8px;height:8px;border-right:2px solid #9ca3af;border-bottom:2px solid #9ca3af;transform:rotate(45deg);transition:transform 0.3s ease;vertical-align:middle;}.kb-mobile-toc-header.active .icon-chevron-down{transform:rotate(-135deg) !important;}.kb-mobile-toc-content{max-height:0;overflow:hidden;transition:max-height 0.35s ease-out;padding:0 20px;}.kb-mobile-toc-header.active + .kb-mobile-toc-content{max-height:70vh !important;overflow-y:auto !important;padding-bottom:20px !important;-webkit-overflow-scrolling:touch;}.kb-mobile-toc .kb-contents-list{margin-top:10px;padding:0;list-style:none;}.kb-mobile-toc .kb-contents-list > li{margin-bottom:4px;}.kb-mobile-toc .kb-contents-list > li > a{padding:6px 0 !important;background:none !important;font-size:14px !important;font-weight:600 !important;color:#111827 !important;display:block;text-decoration:none;}.kb-mobile-toc .kb-sub-list{list-style:none !important;padding-left:0 !important;margin-top:4px !important;margin-bottom:8px !important;}.kb-mobile-toc .kb-sub-list li{position:relative !important;padding-left:18px !important;margin-bottom:4px !important;display:block !important;}.kb-mobile-toc .kb-sub-list li::before{content:"•" !important;position:absolute !important;left:4px !important;top:2px !important;color:#111827 !important;font-weight:bold !important;font-size:14px !important;}.kb-mobile-toc .kb-sub-list li a{display:block !important;font-size:13.5px !important;line-height:1.45 !important;color:#374151 !important;text-decoration:none !important;padding:2px 0 !important;background:none !important;}}@media only screen and (min-width:1025px){.kb-mobile-toc{display:none;}}@media only screen and (max-width:768px){.kb-sidebar-left,.kb-sidebar-right,.kb-article-top .breadcrumb-nav{display:none !important;}.kb-article-container{padding:60px 20px 40px !important;}.kb-article-body h2{font-size:20px !important;margin-top:32px !important;margin-bottom:16px !important;line-height:1.3 !important;}.kb-article-body h3{font-size:18px !important;margin-top:28px !important;margin-bottom:12px !important;}.kb-article-body p{margin-bottom:20px !important;font-size:14px !important;line-height:1.6 !important;color:#000000 !important;}.kb-main-image-wrapper{margin-bottom:24px !important;}.kb-highlight-box{border-radius:12px !important;padding:24px 20px 60px 20px !important;margin:32px 0 !important;position:relative !important;overflow:hidden !important;}.kb-highlight-box::before{width:20px !important;height:20px !important;border:6px solid #fff !important;top:-6px !important;right:-6px !important;}.kb-highlight-title,.kb-highlight-box h2{margin-top:0 !important;margin-bottom:14px !important;font-size:18px !important;line-height:1.35 !important;color:#000 !important;font-weight:700 !important;}.kb-highlight-text,.kb-highlight-box p{font-size:13.5px !important;line-height:1.55 !important;margin-bottom:18px !important;color:#000 !important;}.kb-highlight-footer{display:flex !important;justify-content:flex-end !important;align-items:center !important;width:100% !important;position:static !important;margin-top:0 !important;}.btn-light-blue{font-size:11px !important;font-weight:700 !important;padding:7px 14px !important;position:absolute !important;bottom:0 !important;left:0 !important;border-top:10px solid #ffffff !important;border-right:10px solid #ffffff !important;border-top-right-radius:8px !important;background-color:#c5daff !important;color:#000 !important;display:inline-flex !important;align-items:center !important;cursor:default !important;width:auto !important;box-sizing:border-box !important;}.btn-outline-blue{font-size:13px !important;font-weight:700 !important;padding:8px 16px !important;border-radius:8px !important;display:inline-flex !important;align-items:center !important;gap:8px !important;background:#ffffff !important;color:#2871f0 !important;white-space:nowrap !important;border:none !important;box-sizing:border-box !important;box-shadow:0 4px 12px rgba(0,0,0,0.08) !important;}@media only screen and (max-width:420px){.kb-highlight-footer{flex-direction:column !important;align-items:flex-start !important;}.btn-outline-blue{width:100% !important;justify-content:center !important;}}.kb-article-container{padding:60px 28px 40px !important;}.float-summary-trigger{padding:10px 4px !important;border-radius:0 6px 6px 0 !important;}.vertical-text{font-size:10px !important;}}.kb-person-info{position:absolute;bottom:0;left:0;right:0;padding:12px;background:rgba(0,0,0,0.4);color:var(--white);font-size:12px;font-weight:600;}.kb-person-cta-btn{display:block;width:100%;text-align:center;background:var(--primary);color:var(--white);padding:10px;border-radius:6px;font-size:12px;font-weight:700;margin-top:12px;margin-bottom:20px;}.kb-sidebar-similar-title{font-size:22px;font-weight:800;color:var(--black);margin-top:32px;margin-bottom:12px;}.kb-sidebar-sep{height:1px;background-color:#e5e7eb;width:100%;margin:10px 0;}.kb-sidebar-article-list{margin-bottom:16px;}.kb-sidebar-article-item{margin-bottom:0;cursor:pointer;}.kb-sidebar-article-link{font-size:14px;font-weight:600;line-height:1.5;color:#4b5563;text-decoration:none;transition:color 0.2s;}.kb-sidebar-article-link:hover{color:var(--primary);text-decoration:underline;}.kb-article-meta{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-top:1px solid #e5e7eb;margin-bottom:32px;font-size:14px;}.kb-meta-author{font-weight:500;color:#000000;}.kb-meta-author strong{color:var(--black);font-weight:700;}.kb-meta-author a{color:var(--black);}.kb-meta-author a:hover{color:var(--black);text-decoration:underline;}.kb-meta-info{color:#000000;}.kb-summary-box{background-color:#000;border-radius:12px;padding:24px 32px;margin-top:24px;margin-bottom:40px;display:flex;flex-direction:column;gap:16px;align-items:center;}.kb-summary-text{color:#fff;font-size:16px;font-weight:500;}.kb-summary-text span{color:#c5daff;}.kb-ai-buttons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}.kb-ai-btn{background-color:#fff;border:none;border-radius:8px;padding:8px 16px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#000;cursor:pointer;transition:opacity 0.2s;text-decoration:none;}.kb-ai-btn:hover{opacity:0.9;}.kb-ai-btn img{height:20px;width:auto;}.kb-tldr-box{border:2px dashed #fbbf24;border-radius:12px;padding:24px;margin-bottom:40px;background-color:var(--white);}.kb-tldr-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;}.kb-tldr-icon{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;}.kb-tldr-icon img{width:32px;height:auto;}.kb-tldr-title{font-size:18px;font-weight:800;color:#000;}.kb-tldr-summary{font-size:14px;line-height:1.6;color:#000000;margin-bottom:24px;}.kb-takeaways-block{background-color:#fffbeb;padding:20px;margin:0 -24px -24px -24px;border-bottom-left-radius:10px;border-bottom-right-radius:10px;}.kb-takeaways-title{font-size:16px;font-weight:700;color:#000;margin-bottom:16px;}.kb-takeaways-list{list-style:none;padding:0;margin:0;}.kb-takeaways-list li{position:relative;padding-left:20px;font-size:14px;line-height:1.5;color:#1f2937;margin-bottom:10px;}.kb-takeaways-list li::before{content:"•";position:absolute;left:0;color:#000;font-weight:bold;}.kb-author-box{display:flex;align-items:center;gap:24px;padding:24px;border-radius:20px;border:0.5px solid #000000;background:#ffffff;margin-top:48px;margin-bottom:48px;box-sizing:border-box;width:100%;max-width:754.57px;}.kb-author-box p{font-size:12px;}.kb-author-label{font-size:24px;font-weight:700;line-height:1.2;color:#000000;font-family:Satoshi,sans-serif;width:81px;height:64px;display:flex;flex-direction:column;justify-content:center;flex-shrink:0;}.kb-author-image-wrapper{width:110.56px;height:140.4px;border-radius:7.02px;overflow:hidden;flex-shrink:0;}.kb-author-image-wrapper img{width:100%;height:100%;object-fit:cover;display:block;}.kb-author-info{width:467px;height:128px;display:flex;flex-direction:column;justify-content:space-between;flex-shrink:0;}.kb-author-header{display:flex;flex-direction:column;gap:2px;}.kb-author-name{display:inline-flex;align-items:center;gap:6px;font-size:16px;font-weight:700;color:#2871f0;text-decoration:underline;font-family:Satoshi,sans-serif;width:fit-content;}.kb-author-name:hover{text-decoration:none;}.kb-author-link-icon{width:14px;height:14px;display:inline-block;flex-shrink:0;}.kb-author-role{font-size:12px;font-weight:500;color:#000000;}.kb-author-bio{font-size:13px;line-height:1.4;color:#000000;margin:0 !important;}.kb-author-note{font-size:11px;color:#000000;opacity:0.8;}@media only screen and (max-width:768px){.kb-author-box{flex-direction:column;align-items:center;text-align:center;gap:16px;padding:20px;margin-top:32px;margin-bottom:32px;max-width:100%;height:auto;}.kb-author-label{white-space:normal;width:auto;height:auto;text-align:center;display:block;}.kb-author-info{width:auto;height:auto;display:flex;flex-direction:column;gap:12px;}.kb-author-header{align-items:center;}.kb-author-name{justify-content:center;}}.kb-faq-section{border:2px dashed #3b82f6;border-radius:12px;overflow:hidden;margin-top:60px;margin-bottom:40px;background-color:var(--white);}.kb-faq-header{background-color:#c5daff;padding:32px;border-bottom:1px solid #e5e7eb;}.kb-faq-title{font-size:24px;font-weight:800;color:#000;margin-bottom:12px;}.kb-faq-subtitle{font-size:13px;font-weight:500;color:#000000;line-height:1.4;}.kb-faq-body{padding:0;}.kb-faq-item{padding:32px;margin-bottom:0;background-color:var(--white);}.kb-faq-item:nth-child(even){background-color:#f3f4f6;}.kb-faq-item:last-child{border-bottom:none;}.kb-faq-question{font-size:16px;font-weight:700;color:#000;margin-bottom:12px;line-height:1.4;}.kb-faq-answer{font-size:14px;line-height:1.6;color:#4b5563;}.mobile-only-section{display:none !important;}.mobile-float-summary{position:fixed;left:0;top:30%;z-index:1000;display:none !important;}.float-summary-trigger{background-color:#000;color:#fff;padding:12px 6px;border-radius:0 8px 8px 0;cursor:pointer;box-shadow:2px 0 10px rgba(0,0,0,0.1);display:flex !important;align-items:center;justify-content:center;}.vertical-text{writing-mode:vertical-rl;text-orientation:mixed;transform:rotate(180deg);font-size:11px;font-weight:600;letter-spacing:0.5px;white-space:nowrap;}.float-summary-expanded{display:none;position:absolute;left:0;top:0;background-color:transparent;}.mobile-float-summary.is-open .float-summary-expanded{display:block;}.mobile-float-summary.is-open .float-summary-trigger{display:none !important;}.float-summary-close{background-color:#fff;border:1px solid #e5e7eb;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;position:absolute;top:-30px;left:10px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,0.15);}.float-summary-close img{width:10px;}.float-summary-content{display:flex;align-items:flex-start;gap:8px;}.float-summary-label{background-color:#000;color:#fff;padding:12px 10px;border-radius:0 8px 8px 0;}.float-summary-options{background-color:#fff;border-radius:8px;box-shadow:0 4px 20px rgba(0,0,0,0.2);padding:8px;display:flex;flex-direction:column;gap:4px;}.float-ai-btn{display:flex;align-items:center;gap:10px;padding:8px 16px;text-decoration:none;color:#111827;font-size:13px;font-weight:600;border-radius:6px;transition:all 0.2s;white-space:nowrap;}.float-ai-btn img{width:18px;height:18px;object-fit:contain;}.float-ai-btn:hover{background-color:#f3f4f6;}.mobile-only-section{display:none !important;}.view-more-mobile{display:none !important;}@media only screen and (max-width:767px){.related-blogs-header{flex-direction:column;align-items:flex-start;gap:16px;}.related-blogs-header .view-more-link{display:none !important;}.view-more-mobile{display:flex !important;align-items:center;justify-content:center;width:fit-content;margin:32px auto 0;padding:10px 24px;border:1px solid #2871f0;border-radius:6px;color:#2871f0 !important;font-size:14px;font-weight:500;background-color:var(--white);transition:all 0.3s;}.view-more-mobile:hover{background-color:#2871f0;color:var(--white) !important;}.related-blogs-grid{flex-direction:column;gap:24px;}}.kb-top-fade{position:fixed;top:0;left:0;right:0;height:120px;background:linear-gradient(to bottom,#fff 30%,rgba(255,255,255,0) 100%);z-index:1000;pointer-events:none;opacity:0;transition:opacity 0.4s ease;}.kb-top-fade.is-visible{opacity:1;}@media only screen and (max-width:768px){.mobile-float-summary.is-visible{display:block !important;}.mobile-only-section{display:block !important;margin-top:40px;margin-bottom:20px;}.float-summary-close{width:48px !important;height:48px !important;top:-60px !important;}.float-summary-close img{width:26px !important;}.float-summary-options{padding-right:24px !important;}@media only screen and (max-width:500px){.kb-article-meta{font-size:13px !important;justify-content:space-between !important;gap:10px !important;padding:12px 0 !important;flex-wrap:nowrap !important;}.kb-meta-author,.kb-meta-info{white-space:nowrap !important;}}.kb-summary-box{padding:16px 12px !important;align-items:flex-start !important;width:100% !important;box-sizing:border-box !important;overflow:hidden !important;}.kb-summary-text{font-size:13px !important;margin-bottom:8px !important;width:100% !important;}.kb-ai-buttons{display:flex !important;flex-wrap:nowrap !important;overflow-x:auto !important;-webkit-overflow-scrolling:touch !important;justify-content:flex-start !important;width:100% !important;padding-bottom:10px !important;gap:8px !important;}.kb-ai-buttons::-webkit-scrollbar{height:4px;}.kb-ai-buttons::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.2);border-radius:10px;}@media only screen and (max-width:480px){.kb-summary-box{padding:16px 8px !important;}.kb-ai-buttons{gap:6px !important;}.kb-ai-btn{padding:5px 6px !important;font-size:11px !important;gap:4px !important;}.kb-ai-btn img{height:12px !important;}}.kb-ai-btn{flex-shrink:0 !important;background-color:transparent !important;border:1px solid rgba(255,255,255,0.4) !important;color:#fff !important;padding:6px 10px !important;font-size:12px !important;border-radius:6px !important;}.kb-ai-btn img{height:14px !important;filter:brightness(0) invert(1) !important;}.kb-ai-btn img[alt="Google AI"]{filter:none !important;}}.scroll-popup-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.45);z-index:9998;opacity:0;visibility:hidden;transition:opacity 0.35s ease,visibility 0.35s ease;}.scroll-popup-overlay.is-active{opacity:1;visibility:visible;}.scroll-popup-modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(0.92);z-index:9999;width:100%;max-width:420px;background:#ffffff;border-radius:16px;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,0.18);opacity:0;visibility:hidden;transition:opacity 0.35s ease,transform 0.35s cubic-bezier(0.34,1.56,0.64,1),visibility 0.35s ease;}.scroll-popup-modal.is-active{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1);}.scroll-popup-hero{position:relative;width:100%;background-color:#a8d4f5;overflow:hidden;line-height:0;}.scroll-popup-hero img{width:100%;height:auto;display:block;object-fit:cover;}.scroll-popup-close{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;background:#ffffff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.15);transition:transform 0.2s ease,box-shadow 0.2s ease;z-index:2;}.scroll-popup-close:hover{transform:scale(1.1);box-shadow:0 4px 16px rgba(0,0,0,0.2);}.scroll-popup-close svg{width:14px;height:14px;stroke:#374151;stroke-width:2.5;}.scroll-popup-body{padding:24px 24px 28px;text-align:center;}.scroll-popup-title{font-size:17px;font-weight:700;color:#111827;line-height:1.45;margin-bottom:20px;}.scroll-popup-input-wrap{position:relative;margin-bottom:12px;}.scroll-popup-input{width:100%;padding:13px 16px;border:1.5px solid #e5e7eb;border-radius:10px;font-size:14px;color:#111827;background:#f9fafb;outline:none;transition:border-color 0.2s ease,box-shadow 0.2s ease;box-sizing:border-box;font-family:inherit;}.scroll-popup-input::placeholder{color:#9ca3af;}.scroll-popup-input:focus{border-color:#2871f0;box-shadow:0 0 0 3px rgba(40,113,240,0.12);background:#fff;}.scroll-popup-btn{display:block;width:100%;padding:14px 16px;background:#2871f0;color:#ffffff;font-size:15px;font-weight:700;border:none;border-radius:10px;cursor:pointer;transition:background 0.2s ease,transform 0.15s ease;font-family:inherit;letter-spacing:0.01em;}.scroll-popup-btn:hover{background:#1a5fd4;transform:translateY(-1px);}.scroll-popup-btn:active{transform:translateY(0);}@media only screen and (max-width:480px){.scroll-popup-modal{max-width:calc(100% - 32px);border-radius:12px;}.scroll-popup-body{padding:20px 20px 24px;}.scroll-popup-title{font-size:15px;}}.demo-popup-modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(0.92);z-index:9999;width:400px;height:388px;max-width:400px;background:#ffffff;border-radius:20px;overflow:visible;box-shadow:0 24px 64px rgba(0,0,0,0.22);opacity:0;visibility:hidden;transition:opacity 0.35s ease,transform 0.35s cubic-bezier(0.34,1.56,0.64,1),visibility 0.35s ease;box-sizing:border-box;}.demo-popup-modal.is-active{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1);}.demo-popup-inner{border-radius:20px;overflow:hidden;height:100%;display:flex;flex-direction:column;}.demo-popup-hero{background:#b6d3e8;height:88px;text-align:center;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;flex-shrink:0;}.demo-popup-hero-title{font-size:20px;font-weight:800;color:#000000;margin:0;line-height:1.2;position:relative;z-index:1;white-space:nowrap;}.demo-popup-close{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,0.9);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.15);transition:transform 0.2s ease,background 0.2s ease;z-index:10;}.demo-popup-close:hover{transform:scale(1.1);background:#ffffff;}.demo-popup-close svg{width:14px;height:14px;stroke:#111827;stroke-width:2.5;}.demo-popup-body{padding:24px 58px;display:flex;flex-direction:column;justify-content:center;height:300px;box-sizing:border-box;}.demo-popup-input{width:100%;height:50px;padding:0 16px;border:1px solid #e5e7eb;border-radius:8px;font-size:14px;color:#111827;background:#ffffff;outline:none;transition:border-color 0.2s ease,box-shadow 0.2s ease,background 0.2s ease;box-sizing:border-box;font-family:inherit;}.demo-popup-input::placeholder{color:rgba(0,0,0,0.35);font-size:14px;}.demo-popup-input:focus{border-color:#2871f0;box-shadow:0 0 0 3px rgba(40,113,240,0.12);background:#fff;}.demo-popup-btn{display:flex;align-items:center;justify-content:center;width:135px;height:54px;margin:12px auto 0;padding:0;background:#2871f0;color:#ffffff;font-size:15px;font-weight:700;border:2px solid rgba(255,255,255,0.6);border-radius:8px;cursor:pointer;transition:background 0.2s ease,transform 0.15s ease,box-shadow 0.2s ease;font-family:inherit;letter-spacing:0.01em;box-shadow:inset 0 0 0 1px rgba(255,255,255,0.25);box-sizing:border-box;}.demo-popup-btn:hover{background:#1a5fd4;transform:translateY(-1px);box-shadow:0 6px 20px rgba(40,113,240,0.35),inset 0 0 0 1px rgba(255,255,255,0.25);}.demo-popup-btn:active{transform:translateY(0);}@media only screen and (max-width:480px){.demo-popup-modal{width:calc(100% - 32px);max-width:calc(100% - 32px);height:auto;border-radius:16px;}.demo-popup-inner{border-radius:16px;}.demo-popup-hero{height:72px;}.demo-popup-hero-title{font-size:16px;white-space:normal;}.demo-popup-body{padding:20px 20px 24px;height:auto;}}.channel-table-wrapper{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}.channel-table{width:100%;min-width:650px;border-collapse:collapse;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.3;color:#171717;background:#fff;}.channel-table th,.channel-table td{border:1px solid #888;padding:9px 13px;text-align:left;vertical-align:middle;overflow-wrap:break-word;}.channel-table th{background:#dedede;font-weight:700;white-space:nowrap;}.channel-table th:nth-child(1),.channel-table td:nth-child(1){width:21%;}.channel-table th:nth-child(2),.channel-table td:nth-child(2){width:34%;}.channel-table th:nth-child(3),.channel-table td:nth-child(3){width:17%;text-align:center;}.channel-table th:nth-child(4),.channel-table td:nth-child(4){width:28%;}@media (max-width:768px){.channel-table{font-size:14px;}.channel-table th,.channel-table td{padding:10px;}}@media (max-width:480px){.channel-table{min-width:600px;font-size:13px;}.channel-table th,.channel-table td{padding:9px 10px;}}.preview-missing-image{padding:24px;background:#f3f6fa;border:1px dashed #b8c5d6;color:#46566b;text-align:center;border-radius:8px;font-size:14px;overflow-wrap:anywhere}.kb-main-content{min-width:0}.kb-author-info{min-width:0;flex:1;width:auto;height:auto;gap:8px}.kb-article-body img{max-width:100%;height:auto}.kb-article-body table{display:block;overflow-x:auto;max-width:100%}@media(max-width:1024px){.kb-article-layout{grid-template-columns:minmax(0,1fr)}.kb-sidebar-left,.kb-sidebar-right{display:none!important}}.kb-article-container,.kb-article-layout,.kb-main-content,.kb-article-body{height:auto !important;max-height:none !important;overflow:visible !important;min-width:0;}.kb-article-body img{max-width:100%;}@media (max-width:1024px){.kb-article-layout{grid-template-columns:minmax(0,1fr);}.kb-mobile-toc.is-sticky{max-height:85vh;}.kb-mobile-toc-header.active + .kb-mobile-toc-content{max-height:65vh !important;overflow-y:auto !important;}}@media(max-width:1024px){.kb-mobile-toc.is-sticky{top:70px!important;z-index:1100;max-height:calc(100dvh - 86px)}.kb-mobile-toc-header.active+.kb-mobile-toc-content{max-height:min(500px,60vh)!important;overflow-y:auto!important;overscroll-behavior:contain}.kb-mobile-toc-header i{font-size:12px;transition:transform .3s;color:#9ca3af}.kb-mobile-toc-header.active i{transform:rotate(180deg)}.kb-article-body [id]{scroll-margin-top:120px}}@media(max-width:768px){.kb-highlight-box h2{margin-top:0!important;font-size:12px!important}.kb-highlight-box p{font-size:10px!important}}.scroll-popup-overlay{z-index:2147483000;pointer-events:none}.scroll-popup-overlay.is-active{pointer-events:auto}.scroll-popup-modal.js-scroll-popup-modal,.demo-popup-modal.js-demo-popup-modal{z-index:2147483001;box-sizing:border-box;max-width:calc(100vw - 32px);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow:auto;overscroll-behavior:contain;pointer-events:none}.scroll-popup-modal.js-scroll-popup-modal{width:420px}.demo-popup-modal.js-demo-popup-modal{width:400px;height:auto}.demo-popup-inner,.demo-popup-body{height:auto}.demo-popup-body{min-height:300px}.scroll-popup-modal.is-active,.demo-popup-modal.is-active{opacity:1!important;visibility:visible!important;pointer-events:auto}.scroll-popup-modal form,.demo-popup-modal form{visibility:visible!important;opacity:1!important;width:100%;height:auto!important}.scroll-popup-modal form{display:block!important}.demo-popup-modal form{display:flex!important}.scroll-popup-modal input,.demo-popup-modal input{display:block!important;visibility:visible!important;opacity:1!important}.kb-popup-status:empty{display:none}.kb-popup-status{font-size:13px;line-height:1.4;overflow-wrap:anywhere}.kb-popup-unavailable{background:none;border:0;color:#2871f0;text-decoration:underline;font:inherit;cursor:pointer;padding:8px}@media(max-width:767px){.scroll-popup-modal.js-scroll-popup-modal,.demo-popup-modal.js-demo-popup-modal{left:var(--kb-vv-x,50%);top:var(--kb-vv-y,50%);max-width:calc(var(--kb-vv-w,100vw) - 32px);max-height:calc(var(--kb-vv-h,100dvh) - 32px)}.scroll-popup-modal input,.demo-popup-modal input{font-size:16px;min-height:44px}.scroll-popup-hero img{max-height:180px;object-fit:cover}.demo-popup-body{min-height:0}.demo-popup-close{width:44px;height:44px;top:8px;right:8px}}@media (max-width:1024px){.kb-mobile-toc{display:block!important;visibility:visible!important;opacity:1!important;width:100%;box-sizing:border-box;position:relative;z-index:1001}.kb-mobile-toc.is-sticky{position:fixed!important;top:70px!important;left:20px;right:20px;width:auto!important;z-index:1100}.kb-mobile-toc-header{display:flex!important;visibility:visible!important;align-items:center;justify-content:space-between}.kb-mobile-toc-header i:empty::after{content:'⌄';font-size:18px}.kb-mobile-toc-header.active+.kb-mobile-toc-content{display:block!important;max-height:min(500px,60vh)!important;overflow-y:auto!important}.kb-mobile-toc .kb-contents-list{max-height:none!important;overflow:visible!important}.scroll-popup-modal.js-scroll-popup-modal.is-active{display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;position:fixed!important;z-index:2147483001!important}.scroll-popup-overlay.is-active{display:block!important;visibility:visible!important;opacity:1!important}.scroll-popup-modal .scroll-popup-body,.scroll-popup-modal .scroll-popup-input-wrap{display:block!important;visibility:visible!important}.scroll-popup-modal .scroll-popup-btn{display:block!important;visibility:visible!important;width:100%}}@media(max-width:767px){.scroll-popup-modal.js-scroll-popup-modal{width:420px;max-width:calc(var(--kb-vv-w,100vw) - 32px);max-height:calc(100vh - 32px);max-height:calc(var(--kb-vv-h,100dvh) - 32px);overflow-y:auto}.scroll-popup-modal .scroll-popup-input{font-size:16px!important}.scroll-popup-modal .scroll-popup-hero img{width:100%;height:auto;object-fit:cover}}@media (max-width:768px){.kb-article-container .kb-article-meta{flex-wrap:wrap!important;min-width:0;max-width:100%;box-sizing:border-box;}.kb-article-container .kb-meta-author,.kb-article-container .kb-meta-info{white-space:normal!important;min-width:0;max-width:100%;overflow-wrap:anywhere;}.kb-article-container .kb-main-content{overflow-x:clip!important;}.kb-mobile-toc.is-sticky{left:20px!important;right:20px!important;width:auto!important;}}@media only screen and (max-width:767px){.scroll-popup-modal.js-scroll-popup-modal{width:100%;max-width:min(420px,calc(100vw - 32px));left:50%;top:50%;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;}.scroll-popup-modal.js-scroll-popup-modal.is-active{display:block!important;transform:translate(-50%,-50%) scale(1)!important;visibility:visible!important;opacity:1!important;}.scroll-popup-modal .scroll-popup-hero img{max-height:none;height:auto;width:100%;object-fit:cover;}.scroll-popup-modal .scroll-popup-input{font-size:14px!important;min-height:0;padding:13px 16px;}.scroll-popup-modal .scroll-popup-body{padding:24px 24px 28px;}.scroll-popup-modal .scroll-popup-title{font-size:17px;line-height:1.45;margin-bottom:20px;}.scroll-popup-modal .scroll-popup-btn{padding:14px 16px;font-size:15px;}}@media only screen and (max-width:480px){.scroll-popup-modal.js-scroll-popup-modal{border-radius:12px;}.scroll-popup-modal .scroll-popup-body{padding:20px 20px 24px;}.scroll-popup-modal .scroll-popup-title{font-size:15px;}} .rl-mobile-sidebar{display:none}.kb-tag{flex:0 0 auto;width:auto;max-width:100%}.kb-article-body [id]{scroll-margin-top:120px}@media(max-width:1024px){.rl-mobile-sidebar{display:block;margin:24px 0}.rl-mobile-sidebar .kb-person-cta{max-width:288px}}</style>
-<div class="kb-article-container centered" id="reverse-logistics-blog"><div class="kb-article-top">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reverse Logistics Cost Optimisation for Scaling D2C Brands</title>
+<meta name="description" content="Manage reverse logistics cost with return shipping optimisation, warehouse routing and cost modelling. Compare recovery value and test savings for D2C.">
+</head>
+<body>
+<style>
+@font-face{
+    font-family:'Satoshi';
+    src:url('https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6293459f0e183225bf60608e_Satoshi-Medium.otf') format('opentype');
+    font-weight:500;
+    font-style:normal;
+    font-display:swap;
+}
+@font-face{
+    font-family:'Satoshi';
+    src:url('https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6293459f7e3c95daa6b9954b_Satoshi-Regular.otf') format('opentype');
+    font-weight:400;
+    font-style:normal;
+    font-display:swap;
+}
+@font-face{
+    font-family:'Satoshi';
+    src:url('https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6293459fb71804f9547cb0b2_Satoshi-Bold.otf') format('opentype');
+    font-weight:700;
+    font-style:normal;
+    font-display:swap;
+}
+@font-face{
+    font-family:'Satoshi';
+    src:url('https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6293459f055998a4ff8daeb8_Satoshi-Black.otf') format('opentype');
+    font-weight:900;
+    font-style:normal;
+    font-display:swap;
+}
+:root{
+    --width-base:1220px;
+    --white:#ffffff;
+    --black:#000000;
+    --black-bg:#0e161c;
+    --text-blue:#021726;
+    --blue:#2f75b8;
+    --blue-100:#c5daff;
+    --blue-200:#8eb3f2;
+    --blue-300:#e2edff;
+    --gray-100:#333333;
+    --gray-200:#f1f1f1;
+    --primary:#2871f0;
+    --base-duration:all 0.3s;
+    --font-family:'Satoshi',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    --font-size-base:16px;
+    --line-height-base:1.7;
+}
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+body{
+    background:var(--white);
+    font-family:var(--font-family);
+    font-size:var(--font-size-base);
+    line-height:var(--line-height-base);
+    color:#000000;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+}
+.centered{
+    padding-right:calc((100% - var(--width-base)) / 2);
+    padding-left:calc((100% - var(--width-base)) / 2);
+}
+@media only screen and (max-width:1268px){
+    .centered{
+        padding-right:24px;
+        padding-left:24px;
+    }
+}
+.icon-chevron-down{
+    display:inline-block;
+    width:8px;
+    height:8px;
+    border-right:2px solid #9ca3af;
+    border-bottom:2px solid #9ca3af;
+    transform:rotate(45deg);
+    transition:transform 0.3s ease;
+    vertical-align:middle;
+    margin-left:6px;
+}
+.kb-mobile-toc-header.active .icon-chevron-down{
+    transform:rotate(-135deg);
+}
+.kb-article-body h1{
+    font-size:36px;
+    font-weight:800;
+    line-height:1.25;
+    color:var(--black-bg);
+    margin-top:10px;
+    margin-bottom:24px;
+}
+.kb-article-body h4{
+    font-size:18px;
+    font-weight:700;
+    line-height:1.4;
+    color:var(--black-bg);
+    margin-top:28px;
+    margin-bottom:12px;
+}
+@media only screen and (max-width:768px){
+    .kb-article-body h1{
+        font-size:24px !important;
+        margin-bottom:16px !important;
+    }
+    .kb-article-body h4{
+        font-size:16px !important;
+        margin-top:20px !important;
+        margin-bottom:10px !important;
+    }
+}
+.kb-separator{
+    border:0;
+    border-top:1px solid #e5e7eb;
+    margin:0;
+    width:100%;
+}
+.kb-article-container{
+    padding:100px 0 80px;
+    background-color:var(--white);
+}
+.kb-article-top{
+    margin-bottom:24px;
+}
+.kb-article-top .breadcrumb-nav{
+    justify-content:center;
+}
+.kb-article-top .breadcrumb-nav a,.kb-article-top .breadcrumb-nav .breadcrumb-sep{
+    color:#000000 !important;
+}
+.kb-article-top .breadcrumb-nav a:hover{
+    color:#2871f0 !important;
+}
+.kb-article-top .breadcrumb-nav .breadcrumb-current{
+    color:#2871f0 !important;
+}
+.breadcrumb-nav,.breadcrumb{
+    display:flex !important;
+    align-items:center !important;
+    justify-content:inherit;
+    margin-bottom:24px !important;
+    font-size:14px !important;
+    font-weight:500 !important;
+    color:#4b5563 !important;
+}
+.breadcrumb-nav a,.breadcrumb a,.breadcrumb li a{
+    color:#2871f0 !important;
+    text-decoration:none !important;
+    display:inline !important;
+    transition:color 0.2s;
+}
+.breadcrumb-nav a:hover,.breadcrumb a:hover,.breadcrumb li a:hover{
+    text-decoration:underline !important;
+    color:#2871f0 !important;
+}
+.breadcrumb-sep,.breadcrumb li + li::before{
+    margin:0 6px !important;
+    color:#9ca3af !important;
+    font-size:11px !important;
+    content:">";
+}
+.breadcrumb-current,.breadcrumb .active,.breadcrumb li:last-child,.breadcrumb li:last-child a{
+    color:#2871f0 !important;
+    font-weight:500 !important;
+}
+.breadcrumb ul{
+    display:flex;
+    align-items:center;
+}
+.breadcrumb li{
+    display:flex;
+    align-items:center;
+}
+.kb-article-layout{
+    display:grid;
+    grid-template-columns:260px 1fr 240px;
+    gap:64px;
+    max-width:1320px;
+    margin:0 auto;
+    align-items:start;
+}
+.kb-sidebar-left{
+    position:sticky;
+    top:100px;
+    max-height:calc(100vh - 350px);
+    display:flex;
+    flex-direction:column;
+}
+.kb-contents-title{
+    font-size:18px;
+    font-weight:700;
+    color:var(--black);
+    margin-bottom:20px;
+}
+.kb-contents-list{
+    list-style:none;
+    padding:0;
+    margin:0;
+    overflow-y:auto;
+    padding-right:8px;
+    scrollbar-width:thin;
+    scrollbar-color:#d1d5db transparent;
+}
+.kb-contents-list::-webkit-scrollbar{
+    width:5px;
+}
+.kb-contents-list::-webkit-scrollbar-track{
+    background:transparent;
+}
+.kb-contents-list::-webkit-scrollbar-thumb{
+    background:#e5e7eb;
+    border-radius:10px;
+}
+.kb-contents-list::-webkit-scrollbar-thumb:hover{
+    background:#d1d5db;
+}
+.kb-contents-list > li{
+    margin-bottom:4px;
+}
+.kb-contents-list > li > a{
+    display:block;
+    font-size:15px;
+    font-weight:700;
+    line-height:1.4;
+    color:#111827;
+    padding:10px 12px;
+    border-radius:6px;
+    text-decoration:none;
+    transition:background-color 0.1s ease,color 0.1s ease;
+    border:none !important;
+}
+.kb-contents-list > li > a:hover{
+    background-color:#f3f4f6;
+}
+.kb-contents-list .kb-active-item > a,.kb-contents-list li a.active{
+    color:#000 !important;
+    background-color:#bfd6ff !important;
+    border-radius:6px;
+    border:none !important;
+}
+.kb-sub-list{
+    list-style:none !important;
+    padding-left:0 !important;
+    margin-top:8px !important;
+    margin-bottom:12px !important;
+}
+.kb-sub-list li{
+    position:relative !important;
+    padding-left:20px !important;
+    margin-bottom:2px !important;
+    display:block !important;
+}
+.kb-sub-list li::before{
+    content:"•" !important;
+    position:absolute !important;
+    left:8px !important;
+    top:8px !important;
+    color:#111827 !important;
+    font-weight:bold !important;
+    z-index:1;
+}
+.kb-sub-list li a{
+    display:block !important;
+    font-size:14px !important;
+    line-height:1.5 !important;
+    color:#111827 !important;
+    text-decoration:none !important;
+    padding:6px 10px !important;
+    border-radius:4px !important;
+    transition:all 0.2s !important;
+}
+.kb-sub-list li a:hover{
+    background-color:#f9fafb !important;
+}
+.kb-sub-list li a.active{
+    background-color:#bfd6ff !important;
+    font-weight:700 !important;
+}
+.kb-main-content{
+    max-width:100%;
+    overflow:hidden;
+}
+.kb-main-image-wrapper{
+    margin-bottom:32px;
+    border-radius:16px;
+    overflow:hidden;
+}
+.kb-article-body h2{
+    scroll-margin-top:100px;
+    margin-top:48px;
+    margin-bottom:20px;
+    font-size:32px;
+    font-weight:700;
+    color:var(--black-bg);
+}
+.kb-article-body h3{
+    scroll-margin-top:100px;
+    margin-top:36px;
+    margin-bottom:16px;
+    font-size:24px;
+    font-weight:600;
+    color:var(--black-bg);
+}
+.kb-article-body p{
+    margin-bottom:28px;
+    color:#000000;
+    line-height:1.7;
+    font-size:16px;
+}
+.kb-body-link{
+    text-decoration:underline;
+    color:#2871f0;
+}
+.kb-body-link:focus,.kb-body-link:hover{
+    text-decoration:none;
+}
+.kb-article-body ul{
+    margin-bottom:28px;
+    padding-left:0;
+}
+.kb-article-body li{
+    margin-bottom:10px;
+    color:#000000;
+    line-height:1.4;
+    font-size:16px;
+    position:relative;
+    padding-left:20px;
+}
+.kb-article-body li::before{
+    position:absolute;
+    content:"";
+    top:7px;
+    left:5px;
+    display:inline-block;
+    background-color:#000;
+    border-radius:100%;
+    width:5px;
+    height:5px;
+}
+.kb-case-study-tag{
+    display:none;
+}
+.follow-sec{
+    text-align:center;
+    display:flex;
+    align-items:center;
+    gap:16px;
+    margin-top:32px;
+}
+.social-links{
+    display:flex;
+    gap:12px;
+}
+.social-link{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background-color:#d9e8ff;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    transition:background-color 0.2s ease;
+}
+@media (min-width:769px){
+    .kb-text-highlight{
+        background-color:#d9d9d9;
+        padding:2px 4px;
+        border-radius:2px;
+    }
+    .kb-case-study-tag{
+        display:inline-flex;
+        align-items:center;
+        border:1px solid #2871f0;
+        color:#2871f0;
+        padding:4px 10px;
+        border-radius:4px;
+        font-size:14px;
+        font-weight:500;
+        text-decoration:none;
+        margin-left:10px;
+        margin-right:5px;
+        position:relative;
+        background:#fff;
+        line-height:1;
+        vertical-align:middle;
+        white-space:nowrap;
+        transition:all 0.2s ease;
+    }
+    .kb-case-study-tag:hover{
+        background-color:#2871f0;
+        color:#fff;
+    }
+    .kb-case-study-tag::before{
+        content:"";
+        position:absolute;
+        left:-5px;
+        top:50%;
+        transform:translateY(-50%) rotate(45deg);
+        width:8px;
+        height:8px;
+        background:#fff;
+        border-left:1px solid #2871f0;
+        border-bottom:1px solid #2871f0;
+        transition:all 0.2s ease;
+    }
+    .kb-case-study-tag:hover::before{
+        background:#2871f0;
+    }
+}
+.kb-main-image-wrapper img{
+    width:100%;
+    height:auto;
+    display:block;
+    object-fit:cover;
+}
+.kb-instruction-steps{
+    font-size:14px;
+    line-height:1.6;
+    color:var(--black);
+}
+.kb-instruction-steps p{
+    margin-bottom:16px;
+    font-weight:500;
+}
+.kb-instruction-steps ol{
+    padding-left:16px;
+    margin:0;
+}
+.kb-instruction-steps ol li{
+    margin-bottom:8px;
+}
+.kb-sidebar-right{
+    position:sticky;
+    top:100px;
+}
+.kb-person-cta{
+    background:var(--white);
+    border-radius:12px;
+    overflow:hidden;
+    margin-bottom:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    cursor:pointer;
+    width:100%;
+}
+.kb-person-cta .cta-button{
+    font-size:14px;
+    padding:15px 20px;
+    margin-top:-2px;
+    border-top-left-radius:0;
+    border-top-right-radius:0;
+}
+.cta-button{
+    color:#fff;
+    text-align:center;
+    background-color:#4273eb;
+    border:2px solid #4273eb;
+    border-radius:5px;
+    margin-top:10px;
+    padding:18px 40px;
+    font-size:18px;
+    font-weight:700;
+    line-height:1.4;
+    transition:all 0.3s;
+}
+.kb-person-image-wrapper{
+    width:100%;
+    position:relative;
+}
+.kb-person-image-wrapper:hover{
+    opacity:0.9;
+}
+.kb-person-image-wrapper > img{
+    width:100%;
+    height:auto;
+    object-fit:contain;
+    display:block;
+}
+.kb-tags-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+.kb-tag{
+    display:inline-block;
+    padding:8px 16px;
+    background:#fff7ed;
+    border:1px solid #ffedd5;
+    border-radius:20px;
+    font-size:12px;
+    color:#9a3412;
+    font-weight:600;
+    text-decoration:none;
+    transition:all 0.3s ease;
+    cursor:pointer;
+}
+.kb-tag:hover{
+    background:#ffedd5;
+    transform:translateY(-1px);
+}
+.kb-tag.tag-green{
+    background:#f0fdf4;
+    color:#166534;
+    border-color:#dcfce7;
+}
+.kb-tag.tag-green:hover{
+    background:#dcfce7;
+}
+@media only screen and (max-width:1024px){
+    .kb-article-layout{
+        grid-template-columns:220px 1fr 220px;
+        gap:32px;
+    }
+}
+@media only screen and (max-width:768px){
+    .kb-article-layout{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+    .kb-sidebar-left,.kb-sidebar-right{
+        position:static;
+    }
+    .kb-sidebar-left{
+        order:2;
+    }
+    .kb-main-content{
+        order:1;
+    }
+    .kb-sidebar-right{
+        order:3;
+    }
+    .follow-sec{
+        margin-top:24px;
+    }
+}
+.kb-highlight-box{
+    background:linear-gradient(135deg,#eef5ff 0%,#dbeafe 50%,#c4ddff 100%);
+    border-radius:16px;
+    padding:32px 36px 65px 36px;
+    margin:40px 0;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 4px 20px rgba(40,113,240,0.07);
+}
+.kb-highlight-box::before{
+    content:"";
+    position:absolute;
+    top:-8px;
+    right:-8px;
+    width:28px;
+    height:28px;
+    background-color:var(--primary);
+    border-radius:50%;
+    border:10px solid #ffffff;
+    box-shadow:0 2px 6px rgba(40,113,240,0.2);
+}
+.kb-highlight-title{
+    font-size:26px;
+    font-weight:700;
+    line-height:1.35;
+    margin-top:0;
+    margin-bottom:22px;
+    color:#000;
+}
+.kb-highlight-title-light{
+    color:#5e718d;
+    font-weight:600;
+    display:block;
+}
+.kb-highlight-title-dark{
+    color:#0f172a;
+    font-weight:800;
+    display:block;
+}
+.kb-highlight-text{
+    font-size:15px;
+    line-height:1.68;
+    color:#1e293b;
+    margin-bottom:20px;
+}
+.kb-highlight-text p{
+    margin-bottom:16px;
+    color:#1e293b;
+    line-height:1.68;
+}
+.kb-highlight-text p:last-child{
+    margin-bottom:0;
+}
+.kb-highlight-footer{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:16px;
+    width:100%;
+    margin-top:20px;
+}
+.btn-light-blue{
+    background-color:#c5daff;
+    padding:10px 24px;
+    font-weight:700;
+    font-size:14px;
+    cursor:pointer;
+    position:absolute;
+    bottom:0;
+    left:0;
+    border-top:12px solid #ffffff;
+    border-right:12px solid #ffffff;
+    border-top-right-radius:10px;
+    color:#0f172a;
+    display:inline-flex;
+    align-items:center;
+    letter-spacing:-0.01em;
+}
+.btn-outline-blue{
+    background:#ffffff;
+    color:#2871f0;
+    padding:12px 26px;
+    border-radius:8px;
+    font-weight:700;
+    font-size:15px;
+    border:none;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    text-decoration:none !important;
+    box-shadow:0 4px 14px rgba(0,0,0,0.06);
+    transition:transform 0.2s ease,box-shadow 0.2s ease;
+}
+.btn-outline-blue:hover{
+    background:#f8fafc;
+    box-shadow:0 6px 18px rgba(40,113,240,0.16);
+    transform:translateY(-1px);
+}
+.btn-outline-blue svg{
+    stroke:#2871f0;
+    transition:transform 0.2s ease;
+}
+.btn-outline-blue:hover svg{
+    transform:translateX(2px);
+}
+.diag-title{
+    text-align:center;
+    font-size:18px;
+    font-weight:700;
+    margin-bottom:20px;
+    color:var(--black-bg);
+}
+@media only screen and (max-width:1024px){
+    .kb-mobile-toc{
+        display:block !important;
+        margin-bottom:24px;
+        background:var(--white);
+        border:1px solid #e5e7eb;
+        border-radius:12px;
+        overflow:hidden;
+        box-shadow:0 4px 12px rgba(0,0,0,0.05);
+        transition:all 0.3s ease;
+    }
+    .kb-mobile-toc.is-sticky{
+        position:fixed !important;
+        top:70px !important;
+        left:20px !important;
+        right:20px !important;
+        z-index:1001 !important;
+        margin-bottom:0 !important;
+        background:#ffffff !important;
+        border:1px solid #e5e7eb !important;
+        border-radius:12px !important;
+        box-shadow:0 8px 24px rgba(0,0,0,0.12) !important;
+        animation:kbSlideDown 0.3s ease-out;
+    }
+    @keyframes kbSlideDown{
+        from{
+            transform:translateY(-10px);
+            opacity:0;
+        }
+        to{
+            transform:translateY(0);
+            opacity:1;
+        }
+    }
+    .kb-mobile-toc-header{
+        width:100%;
+        padding:16px 20px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        background:none;
+        border:none;
+        font-size:16px;
+        font-weight:600;
+        color:#4b5563;
+        cursor:pointer;
+    }
+    .kb-mobile-toc-header .icon-chevron-down{
+        display:inline-block;
+        width:8px;
+        height:8px;
+        border-right:2px solid #9ca3af;
+        border-bottom:2px solid #9ca3af;
+        transform:rotate(45deg);
+        transition:transform 0.3s ease;
+        vertical-align:middle;
+    }
+    .kb-mobile-toc-header.active .icon-chevron-down{
+        transform:rotate(-135deg) !important;
+    }
+    .kb-mobile-toc-content{
+        max-height:0;
+        overflow:hidden;
+        transition:max-height 0.35s ease-out;
+        padding:0 20px;
+    }
+    .kb-mobile-toc-header.active + .kb-mobile-toc-content{
+        max-height:70vh !important;
+        overflow-y:auto !important;
+        padding-bottom:20px !important;
+        -webkit-overflow-scrolling:touch;
+    }
+    .kb-mobile-toc .kb-contents-list{
+        margin-top:10px;
+        padding:0;
+        list-style:none;
+    }
+    .kb-mobile-toc .kb-contents-list > li{
+        margin-bottom:4px;
+    }
+    .kb-mobile-toc .kb-contents-list > li > a{
+        padding:6px 0 !important;
+        background:none !important;
+        font-size:14px !important;
+        font-weight:600 !important;
+        color:#111827 !important;
+        display:block;
+        text-decoration:none;
+    }
+    .kb-mobile-toc .kb-sub-list{
+        list-style:none !important;
+        padding-left:0 !important;
+        margin-top:4px !important;
+        margin-bottom:8px !important;
+    }
+    .kb-mobile-toc .kb-sub-list li{
+        position:relative !important;
+        padding-left:18px !important;
+        margin-bottom:4px !important;
+        display:block !important;
+    }
+    .kb-mobile-toc .kb-sub-list li::before{
+        content:"•" !important;
+        position:absolute !important;
+        left:4px !important;
+        top:2px !important;
+        color:#111827 !important;
+        font-weight:bold !important;
+        font-size:14px !important;
+    }
+    .kb-mobile-toc .kb-sub-list li a{
+        display:block !important;
+        font-size:13.5px !important;
+        line-height:1.45 !important;
+        color:#374151 !important;
+        text-decoration:none !important;
+        padding:2px 0 !important;
+        background:none !important;
+    }
+}
+@media only screen and (min-width:1025px){
+    .kb-mobile-toc{
+        display:none;
+    }
+}
+@media only screen and (max-width:768px){
+    .kb-sidebar-left,.kb-sidebar-right,.kb-article-top .breadcrumb-nav{
+        display:none !important;
+    }
+    .kb-article-container{
+        padding:60px 20px 40px !important;
+    }
+    .kb-article-body h2{
+        font-size:20px !important;
+        margin-top:32px !important;
+        margin-bottom:16px !important;
+        line-height:1.3 !important;
+    }
+    .kb-article-body h3{
+        font-size:18px !important;
+        margin-top:28px !important;
+        margin-bottom:12px !important;
+    }
+    .kb-article-body p{
+        margin-bottom:20px !important;
+        font-size:14px !important;
+        line-height:1.6 !important;
+        color:#000000 !important;
+    }
+    .kb-main-image-wrapper{
+        margin-bottom:24px !important;
+    }
+    .kb-highlight-box{
+        border-radius:12px !important;
+        padding:24px 20px 60px 20px !important;
+        margin:32px 0 !important;
+        position:relative !important;
+        overflow:hidden !important;
+    }
+    .kb-highlight-box::before{
+        width:20px !important;
+        height:20px !important;
+        border:6px solid #fff !important;
+        top:-6px !important;
+        right:-6px !important;
+    }
+    .kb-highlight-title,.kb-highlight-box h2{
+        margin-top:0 !important;
+        margin-bottom:14px !important;
+        font-size:18px !important;
+        line-height:1.35 !important;
+        color:#000 !important;
+        font-weight:700 !important;
+    }
+    .kb-highlight-text,.kb-highlight-box p{
+        font-size:13.5px !important;
+        line-height:1.55 !important;
+        margin-bottom:18px !important;
+        color:#000 !important;
+    }
+    .kb-highlight-footer{
+        display:flex !important;
+        justify-content:flex-end !important;
+        align-items:center !important;
+        width:100% !important;
+        position:static !important;
+        margin-top:0 !important;
+    }
+    .btn-light-blue{
+        font-size:11px !important;
+        font-weight:700 !important;
+        padding:7px 14px !important;
+        position:absolute !important;
+        bottom:0 !important;
+        left:0 !important;
+        border-top:10px solid #ffffff !important;
+        border-right:10px solid #ffffff !important;
+        border-top-right-radius:8px !important;
+        background-color:#c5daff !important;
+        color:#000 !important;
+        display:inline-flex !important;
+        align-items:center !important;
+        cursor:default !important;
+        width:auto !important;
+        box-sizing:border-box !important;
+    }
+    .btn-outline-blue{
+        font-size:13px !important;
+        font-weight:700 !important;
+        padding:8px 16px !important;
+        border-radius:8px !important;
+        display:inline-flex !important;
+        align-items:center !important;
+        gap:8px !important;
+        background:#ffffff !important;
+        color:#2871f0 !important;
+        white-space:nowrap !important;
+        border:none !important;
+        box-sizing:border-box !important;
+        box-shadow:0 4px 12px rgba(0,0,0,0.08) !important;
+    }
+    @media only screen and (max-width:420px){
+        .kb-highlight-footer{
+            flex-direction:column !important;
+            align-items:flex-start !important;
+        }
+        .btn-outline-blue{
+            width:100% !important;
+            justify-content:center !important;
+        }
+    }
+    .kb-article-container{
+        padding:60px 28px 40px !important;
+    }
+    .float-summary-trigger{
+        padding:10px 4px !important;
+        border-radius:0 6px 6px 0 !important;
+    }
+    .vertical-text{
+        font-size:10px !important;
+    }
+}
+.kb-person-info{
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+    padding:12px;
+    background:rgba(0,0,0,0.4);
+    color:var(--white);
+    font-size:12px;
+    font-weight:600;
+}
+.kb-person-cta-btn{
+    display:block;
+    width:100%;
+    text-align:center;
+    background:var(--primary);
+    color:var(--white);
+    padding:10px;
+    border-radius:6px;
+    font-size:12px;
+    font-weight:700;
+    margin-top:12px;
+    margin-bottom:20px;
+}
+.kb-sidebar-similar-title{
+    font-size:22px;
+    font-weight:800;
+    color:var(--black);
+    margin-top:32px;
+    margin-bottom:12px;
+}
+.kb-sidebar-sep{
+    height:1px;
+    background-color:#e5e7eb;
+    width:100%;
+    margin:10px 0;
+}
+.kb-sidebar-article-list{
+    margin-bottom:16px;
+}
+.kb-sidebar-article-item{
+    margin-bottom:0;
+    cursor:pointer;
+}
+.kb-sidebar-article-link{
+    font-size:14px;
+    font-weight:600;
+    line-height:1.5;
+    color:#4b5563;
+    text-decoration:none;
+    transition:color 0.2s;
+}
+.kb-sidebar-article-link:hover{
+    color:var(--primary);
+    text-decoration:underline;
+}
+.kb-article-meta{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px 0;
+    border-top:1px solid #e5e7eb;
+    margin-bottom:32px;
+    font-size:14px;
+}
+.kb-meta-author{
+    font-weight:500;
+    color:#000000;
+}
+.kb-meta-author strong{
+    color:var(--black);
+    font-weight:700;
+}
+.kb-meta-author a{
+    color:var(--black);
+}
+.kb-meta-author a:hover{
+    color:var(--black);
+    text-decoration:underline;
+}
+.kb-meta-info{
+    color:#000000;
+}
+.kb-summary-box{
+    background-color:#000;
+    border-radius:12px;
+    padding:24px 32px;
+    margin-top:24px;
+    margin-bottom:40px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+    align-items:center;
+}
+.kb-summary-text{
+    color:#fff;
+    font-size:16px;
+    font-weight:500;
+}
+.kb-summary-text span{
+    color:#c5daff;
+}
+.kb-ai-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+}
+.kb-ai-btn{
+    background-color:#fff;
+    border:none;
+    border-radius:8px;
+    padding:8px 16px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:14px;
+    font-weight:700;
+    color:#000;
+    cursor:pointer;
+    transition:opacity 0.2s;
+    text-decoration:none;
+}
+.kb-ai-btn:hover{
+    opacity:0.9;
+}
+.kb-ai-btn img{
+    height:20px;
+    width:auto;
+}
+.kb-tldr-box{
+    border:2px dashed #fbbf24;
+    border-radius:12px;
+    padding:24px;
+    margin-bottom:40px;
+    background-color:var(--white);
+}
+.kb-tldr-header{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:20px;
+}
+.kb-tldr-icon{
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.kb-tldr-icon img{
+    width:32px;
+    height:auto;
+}
+.kb-tldr-title{
+    font-size:18px;
+    font-weight:800;
+    color:#000;
+}
+.kb-tldr-summary{
+    font-size:14px;
+    line-height:1.6;
+    color:#000000;
+    margin-bottom:24px;
+}
+.kb-takeaways-block{
+    background-color:#fffbeb;
+    padding:20px;
+    margin:0 -24px -24px -24px;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+}
+.kb-takeaways-title{
+    font-size:16px;
+    font-weight:700;
+    color:#000;
+    margin-bottom:16px;
+}
+.kb-takeaways-list{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+.kb-takeaways-list li{
+    position:relative;
+    padding-left:20px;
+    font-size:14px;
+    line-height:1.5;
+    color:#1f2937;
+    margin-bottom:10px;
+}
+.kb-takeaways-list li::before{
+    content:"•";
+    position:absolute;
+    left:0;
+    color:#000;
+    font-weight:bold;
+}
+.kb-author-box{
+    display:flex;
+    align-items:center;
+    gap:24px;
+    padding:24px;
+    border-radius:20px;
+    border:0.5px solid #000000;
+    background:#ffffff;
+    margin-top:48px;
+    margin-bottom:48px;
+    box-sizing:border-box;
+    width:100%;
+    max-width:754.57px;
+}
+.kb-author-box p{
+    font-size:12px;
+}
+.kb-author-label{
+    font-size:24px;
+    font-weight:700;
+    line-height:1.2;
+    color:#000000;
+    font-family:Satoshi,sans-serif;
+    width:81px;
+    height:64px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    flex-shrink:0;
+}
+.kb-author-image-wrapper{
+    width:110.56px;
+    height:140.4px;
+    border-radius:7.02px;
+    overflow:hidden;
+    flex-shrink:0;
+}
+.kb-author-image-wrapper img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+.kb-author-info{
+    width:467px;
+    height:128px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    flex-shrink:0;
+}
+.kb-author-header{
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+}
+.kb-author-name{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-size:16px;
+    font-weight:700;
+    color:#2871f0;
+    text-decoration:underline;
+    font-family:Satoshi,sans-serif;
+    width:fit-content;
+}
+.kb-author-name:hover{
+    text-decoration:none;
+}
+.kb-author-link-icon{
+    width:14px;
+    height:14px;
+    display:inline-block;
+    flex-shrink:0;
+}
+.kb-author-role{
+    font-size:12px;
+    font-weight:500;
+    color:#000000;
+}
+.kb-author-bio{
+    font-size:13px;
+    line-height:1.4;
+    color:#000000;
+    margin:0 !important;
+}
+.kb-author-note{
+    font-size:11px;
+    color:#000000;
+    opacity:0.8;
+}
+@media only screen and (max-width:768px){
+    .kb-author-box{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+        gap:16px;
+        padding:20px;
+        margin-top:32px;
+        margin-bottom:32px;
+        max-width:100%;
+        height:auto;
+    }
+    .kb-author-label{
+        white-space:normal;
+        width:auto;
+        height:auto;
+        text-align:center;
+        display:block;
+    }
+    .kb-author-info{
+        width:auto;
+        height:auto;
+        display:flex;
+        flex-direction:column;
+        gap:12px;
+    }
+    .kb-author-header{
+        align-items:center;
+    }
+    .kb-author-name{
+        justify-content:center;
+    }
+}
+.kb-faq-section{
+    border:2px dashed #3b82f6;
+    border-radius:12px;
+    overflow:hidden;
+    margin-top:60px;
+    margin-bottom:40px;
+    background-color:var(--white);
+}
+.kb-faq-header{
+    background-color:#c5daff;
+    padding:32px;
+    border-bottom:1px solid #e5e7eb;
+}
+.kb-faq-title{
+    font-size:24px;
+    font-weight:800;
+    color:#000;
+    margin-bottom:12px;
+}
+.kb-faq-subtitle{
+    font-size:13px;
+    font-weight:500;
+    color:#000000;
+    line-height:1.4;
+}
+.kb-faq-body{
+    padding:0;
+}
+.kb-faq-item{
+    padding:32px;
+    margin-bottom:0;
+    background-color:var(--white);
+}
+.kb-faq-item:nth-child(even){
+    background-color:#f3f4f6;
+}
+.kb-faq-item:last-child{
+    border-bottom:none;
+}
+.kb-faq-question{
+    font-size:16px;
+    font-weight:700;
+    color:#000;
+    margin-bottom:12px;
+    line-height:1.4;
+}
+.kb-faq-answer{
+    font-size:14px;
+    line-height:1.6;
+    color:#4b5563;
+}
+.mobile-only-section{
+    display:none !important;
+}
+.mobile-float-summary{
+    position:fixed;
+    left:0;
+    top:30%;
+    z-index:1000;
+    display:none !important;
+}
+.float-summary-trigger{
+    background-color:#000;
+    color:#fff;
+    padding:12px 6px;
+    border-radius:0 8px 8px 0;
+    cursor:pointer;
+    box-shadow:2px 0 10px rgba(0,0,0,0.1);
+    display:flex !important;
+    align-items:center;
+    justify-content:center;
+}
+.vertical-text{
+    writing-mode:vertical-rl;
+    text-orientation:mixed;
+    transform:rotate(180deg);
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:0.5px;
+    white-space:nowrap;
+}
+.float-summary-expanded{
+    display:none;
+    position:absolute;
+    left:0;
+    top:0;
+    background-color:transparent;
+}
+.mobile-float-summary.is-open .float-summary-expanded{
+    display:block;
+}
+.mobile-float-summary.is-open .float-summary-trigger{
+    display:none !important;
+}
+.float-summary-close{
+    background-color:#fff;
+    border:1px solid #e5e7eb;
+    border-radius:50%;
+    width:24px;
+    height:24px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:absolute;
+    top:-30px;
+    left:10px;
+    cursor:pointer;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+.float-summary-close img{
+    width:10px;
+}
+.float-summary-content{
+    display:flex;
+    align-items:flex-start;
+    gap:8px;
+}
+.float-summary-label{
+    background-color:#000;
+    color:#fff;
+    padding:12px 10px;
+    border-radius:0 8px 8px 0;
+}
+.float-summary-options{
+    background-color:#fff;
+    border-radius:8px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.2);
+    padding:8px;
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+.float-ai-btn{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:8px 16px;
+    text-decoration:none;
+    color:#111827;
+    font-size:13px;
+    font-weight:600;
+    border-radius:6px;
+    transition:all 0.2s;
+    white-space:nowrap;
+}
+.float-ai-btn img{
+    width:18px;
+    height:18px;
+    object-fit:contain;
+}
+.float-ai-btn:hover{
+    background-color:#f3f4f6;
+}
+.mobile-only-section{
+    display:none !important;
+}
+.view-more-mobile{
+    display:none !important;
+}
+@media only screen and (max-width:767px){
+    .related-blogs-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:16px;
+    }
+    .related-blogs-header .view-more-link{
+        display:none !important;
+    }
+    .view-more-mobile{
+        display:flex !important;
+        align-items:center;
+        justify-content:center;
+        width:fit-content;
+        margin:32px auto 0;
+        padding:10px 24px;
+        border:1px solid #2871f0;
+        border-radius:6px;
+        color:#2871f0 !important;
+        font-size:14px;
+        font-weight:500;
+        background-color:var(--white);
+        transition:all 0.3s;
+    }
+    .view-more-mobile:hover{
+        background-color:#2871f0;
+        color:var(--white) !important;
+    }
+    .related-blogs-grid{
+        flex-direction:column;
+        gap:24px;
+    }
+}
+.kb-top-fade{
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    height:120px;
+    background:linear-gradient(to bottom,#fff 30%,rgba(255,255,255,0) 100%);
+    z-index:1000;
+    pointer-events:none;
+    opacity:0;
+    transition:opacity 0.4s ease;
+}
+.kb-top-fade.is-visible{
+    opacity:1;
+}
+@media only screen and (max-width:768px){
+    .mobile-float-summary.is-visible{
+        display:block !important;
+    }
+    .mobile-only-section{
+        display:block !important;
+        margin-top:40px;
+        margin-bottom:20px;
+    }
+    .float-summary-close{
+        width:48px !important;
+        height:48px !important;
+        top:-60px !important;
+    }
+    .float-summary-close img{
+        width:26px !important;
+    }
+    .float-summary-options{
+        padding-right:24px !important;
+    }
+    @media only screen and (max-width:500px){
+        .kb-article-meta{
+            font-size:13px !important;
+            justify-content:space-between !important;
+            gap:10px !important;
+            padding:12px 0 !important;
+            flex-wrap:nowrap !important;
+        }
+        .kb-meta-author,.kb-meta-info{
+            white-space:nowrap !important;
+        }
+    }
+    .kb-summary-box{
+        padding:16px 12px !important;
+        align-items:flex-start !important;
+        width:100% !important;
+        box-sizing:border-box !important;
+        overflow:hidden !important;
+    }
+    .kb-summary-text{
+        font-size:13px !important;
+        margin-bottom:8px !important;
+        width:100% !important;
+    }
+    .kb-ai-buttons{
+        display:flex !important;
+        flex-wrap:nowrap !important;
+        overflow-x:auto !important;
+        -webkit-overflow-scrolling:touch !important;
+        justify-content:flex-start !important;
+        width:100% !important;
+        padding-bottom:10px !important;
+        gap:8px !important;
+    }
+    .kb-ai-buttons::-webkit-scrollbar{
+        height:4px;
+    }
+    .kb-ai-buttons::-webkit-scrollbar-thumb{
+        background:rgba(255,255,255,0.2);
+        border-radius:10px;
+    }
+    @media only screen and (max-width:480px){
+        .kb-summary-box{
+            padding:16px 8px !important;
+        }
+        .kb-ai-buttons{
+            gap:6px !important;
+        }
+        .kb-ai-btn{
+            padding:5px 6px !important;
+            font-size:11px !important;
+            gap:4px !important;
+        }
+        .kb-ai-btn img{
+            height:12px !important;
+        }
+    }
+    .kb-ai-btn{
+        flex-shrink:0 !important;
+        background-color:transparent !important;
+        border:1px solid rgba(255,255,255,0.4) !important;
+        color:#fff !important;
+        padding:6px 10px !important;
+        font-size:12px !important;
+        border-radius:6px !important;
+    }
+    .kb-ai-btn img{
+        height:14px !important;
+        filter:brightness(0) invert(1) !important;
+    }
+    .kb-ai-btn img[alt="Google AI"]{
+        filter:none !important;
+    }
+}
+.scroll-popup-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    z-index:9998;
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.35s ease,visibility 0.35s ease;
+}
+.scroll-popup-overlay.is-active{
+    opacity:1;
+    visibility:visible;
+}
+.scroll-popup-modal{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(0.92);
+    z-index:9999;
+    width:100%;
+    max-width:420px;
+    background:#ffffff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 24px 64px rgba(0,0,0,0.18);
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.35s ease,transform 0.35s cubic-bezier(0.34,1.56,0.64,1),visibility 0.35s ease;
+}
+.scroll-popup-modal.is-active{
+    opacity:1;
+    visibility:visible;
+    transform:translate(-50%,-50%) scale(1);
+}
+.scroll-popup-hero{
+    position:relative;
+    width:100%;
+    background-color:#a8d4f5;
+    overflow:hidden;
+    line-height:0;
+}
+.scroll-popup-hero img{
+    width:100%;
+    height:auto;
+    display:block;
+    object-fit:cover;
+}
+.scroll-popup-close{
+    position:absolute;
+    top:12px;
+    right:12px;
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    background:#ffffff;
+    border:none;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+    transition:transform 0.2s ease,box-shadow 0.2s ease;
+    z-index:2;
+}
+.scroll-popup-close:hover{
+    transform:scale(1.1);
+    box-shadow:0 4px 16px rgba(0,0,0,0.2);
+}
+.scroll-popup-close svg{
+    width:14px;
+    height:14px;
+    stroke:#374151;
+    stroke-width:2.5;
+}
+.scroll-popup-body{
+    padding:24px 24px 28px;
+    text-align:center;
+}
+.scroll-popup-title{
+    font-size:17px;
+    font-weight:700;
+    color:#111827;
+    line-height:1.45;
+    margin-bottom:20px;
+}
+.scroll-popup-input-wrap{
+    position:relative;
+    margin-bottom:12px;
+}
+.scroll-popup-input{
+    width:100%;
+    padding:13px 16px;
+    border:1.5px solid #e5e7eb;
+    border-radius:10px;
+    font-size:14px;
+    color:#111827;
+    background:#f9fafb;
+    outline:none;
+    transition:border-color 0.2s ease,box-shadow 0.2s ease;
+    box-sizing:border-box;
+    font-family:inherit;
+}
+.scroll-popup-input::placeholder{
+    color:#9ca3af;
+}
+.scroll-popup-input:focus{
+    border-color:#2871f0;
+    box-shadow:0 0 0 3px rgba(40,113,240,0.12);
+    background:#fff;
+}
+.scroll-popup-btn{
+    display:block;
+    width:100%;
+    padding:14px 16px;
+    background:#2871f0;
+    color:#ffffff;
+    font-size:15px;
+    font-weight:700;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:background 0.2s ease,transform 0.15s ease;
+    font-family:inherit;
+    letter-spacing:0.01em;
+}
+.scroll-popup-btn:hover{
+    background:#1a5fd4;
+    transform:translateY(-1px);
+}
+.scroll-popup-btn:active{
+    transform:translateY(0);
+}
+@media only screen and (max-width:480px){
+    .scroll-popup-modal{
+        max-width:calc(100% - 32px);
+        border-radius:12px;
+    }
+    .scroll-popup-body{
+        padding:20px 20px 24px;
+    }
+    .scroll-popup-title{
+        font-size:15px;
+    }
+}
+.demo-popup-modal{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(0.92);
+    z-index:9999;
+    width:400px;
+    height:388px;
+    max-width:400px;
+    background:#ffffff;
+    border-radius:20px;
+    overflow:visible;
+    box-shadow:0 24px 64px rgba(0,0,0,0.22);
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.35s ease,transform 0.35s cubic-bezier(0.34,1.56,0.64,1),visibility 0.35s ease;
+    box-sizing:border-box;
+}
+.demo-popup-modal.is-active{
+    opacity:1;
+    visibility:visible;
+    transform:translate(-50%,-50%) scale(1);
+}
+.demo-popup-inner{
+    border-radius:20px;
+    overflow:hidden;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+}
+.demo-popup-hero{
+    background:#b6d3e8;
+    height:88px;
+    text-align:center;
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    box-sizing:border-box;
+    flex-shrink:0;
+}
+.demo-popup-hero-title{
+    font-size:20px;
+    font-weight:800;
+    color:#000000;
+    margin:0;
+    line-height:1.2;
+    position:relative;
+    z-index:1;
+    white-space:nowrap;
+}
+.demo-popup-close{
+    position:absolute;
+    top:16px;
+    right:16px;
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.9);
+    border:none;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+    transition:transform 0.2s ease,background 0.2s ease;
+    z-index:10;
+}
+.demo-popup-close:hover{
+    transform:scale(1.1);
+    background:#ffffff;
+}
+.demo-popup-close svg{
+    width:14px;
+    height:14px;
+    stroke:#111827;
+    stroke-width:2.5;
+}
+.demo-popup-body{
+    padding:24px 58px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    height:300px;
+    box-sizing:border-box;
+}
+.demo-popup-input{
+    width:100%;
+    height:50px;
+    padding:0 16px;
+    border:1px solid #e5e7eb;
+    border-radius:8px;
+    font-size:14px;
+    color:#111827;
+    background:#ffffff;
+    outline:none;
+    transition:border-color 0.2s ease,box-shadow 0.2s ease,background 0.2s ease;
+    box-sizing:border-box;
+    font-family:inherit;
+}
+.demo-popup-input::placeholder{
+    color:rgba(0,0,0,0.35);
+    font-size:14px;
+}
+.demo-popup-input:focus{
+    border-color:#2871f0;
+    box-shadow:0 0 0 3px rgba(40,113,240,0.12);
+    background:#fff;
+}
+.demo-popup-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:135px;
+    height:54px;
+    margin:12px auto 0;
+    padding:0;
+    background:#2871f0;
+    color:#ffffff;
+    font-size:15px;
+    font-weight:700;
+    border:2px solid rgba(255,255,255,0.6);
+    border-radius:8px;
+    cursor:pointer;
+    transition:background 0.2s ease,transform 0.15s ease,box-shadow 0.2s ease;
+    font-family:inherit;
+    letter-spacing:0.01em;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,0.25);
+    box-sizing:border-box;
+}
+.demo-popup-btn:hover{
+    background:#1a5fd4;
+    transform:translateY(-1px);
+    box-shadow:0 6px 20px rgba(40,113,240,0.35),inset 0 0 0 1px rgba(255,255,255,0.25);
+}
+.demo-popup-btn:active{
+    transform:translateY(0);
+}
+@media only screen and (max-width:480px){
+    .demo-popup-modal{
+        width:calc(100% - 32px);
+        max-width:calc(100% - 32px);
+        height:auto;
+        border-radius:16px;
+    }
+    .demo-popup-inner{
+        border-radius:16px;
+    }
+    .demo-popup-hero{
+        height:72px;
+    }
+    .demo-popup-hero-title{
+        font-size:16px;
+        white-space:normal;
+    }
+    .demo-popup-body{
+        padding:20px 20px 24px;
+        height:auto;
+    }
+}
+.channel-table-wrapper{
+    width:100%;
+    max-width:100%;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+}
+.channel-table{
+    width:100%;
+    min-width:650px;
+    border-collapse:collapse;
+    table-layout:fixed;
+    font-family:Arial,Helvetica,sans-serif;
+    font-size:15px;
+    line-height:1.3;
+    color:#171717;
+    background:#fff;
+}
+.channel-table th,.channel-table td{
+    border:1px solid #888;
+    padding:9px 13px;
+    text-align:left;
+    vertical-align:middle;
+    overflow-wrap:break-word;
+}
+.channel-table th{
+    background:#dedede;
+    font-weight:700;
+    white-space:nowrap;
+}
+.channel-table th:nth-child(1),.channel-table td:nth-child(1){
+    width:21%;
+}
+.channel-table th:nth-child(2),.channel-table td:nth-child(2){
+    width:34%;
+}
+.channel-table th:nth-child(3),.channel-table td:nth-child(3){
+    width:17%;
+    text-align:center;
+}
+.channel-table th:nth-child(4),.channel-table td:nth-child(4){
+    width:28%;
+}
+@media (max-width:768px){
+    .channel-table{
+        font-size:14px;
+    }
+    .channel-table th,.channel-table td{
+        padding:10px;
+    }
+}
+@media (max-width:480px){
+    .channel-table{
+        min-width:600px;
+        font-size:13px;
+    }
+    .channel-table th,.channel-table td{
+        padding:9px 10px;
+    }
+}
+.preview-missing-image{
+    padding:24px;
+    background:#f3f6fa;
+    border:1px dashed #b8c5d6;
+    color:#46566b;
+    text-align:center;
+    border-radius:8px;
+    font-size:14px;
+    overflow-wrap:anywhere
+}
+.kb-main-content{
+    min-width:0
+}
+.kb-author-info{
+    min-width:0;
+    flex:1;
+    width:auto;
+    height:auto;
+    gap:8px
+}
+.kb-article-body img{
+    max-width:100%;
+    height:auto
+}
+.kb-article-body table{
+    display:block;
+    overflow-x:auto;
+    max-width:100%
+}
+@media(max-width:1024px){
+    .kb-article-layout{
+        grid-template-columns:minmax(0,1fr)
+    }
+    .kb-sidebar-left,.kb-sidebar-right{
+        display:none!important
+    }
+}
+.kb-article-container,.kb-article-layout,.kb-main-content,.kb-article-body{
+    height:auto !important;
+    max-height:none !important;
+    overflow:visible !important;
+    min-width:0;
+}
+.kb-article-body img{
+    max-width:100%;
+}
+@media (max-width:1024px){
+    .kb-article-layout{
+        grid-template-columns:minmax(0,1fr);
+    }
+    .kb-mobile-toc.is-sticky{
+        max-height:85vh;
+    }
+    .kb-mobile-toc-header.active + .kb-mobile-toc-content{
+        max-height:65vh !important;
+        overflow-y:auto !important;
+    }
+}
+@media(max-width:1024px){
+    .kb-mobile-toc.is-sticky{
+        top:70px!important;
+        z-index:1100;
+        max-height:calc(100dvh - 86px)
+    }
+    .kb-mobile-toc-header.active+.kb-mobile-toc-content{
+        max-height:min(500px,60vh)!important;
+        overflow-y:auto!important;
+        overscroll-behavior:contain
+    }
+    .kb-mobile-toc-header i{
+        font-size:12px;
+        transition:transform .3s;
+        color:#9ca3af
+    }
+    .kb-mobile-toc-header.active i{
+        transform:rotate(180deg)
+    }
+    .kb-article-body [id]{
+        scroll-margin-top:120px
+    }
+}
+@media(max-width:768px){
+    .kb-highlight-box h2{
+        margin-top:0!important;
+        font-size:12px!important
+    }
+    .kb-highlight-box p{
+        font-size:10px!important
+    }
+}
+.scroll-popup-overlay{
+    z-index:2147483000;
+    pointer-events:none
+}
+.scroll-popup-overlay.is-active{
+    pointer-events:auto
+}
+.scroll-popup-modal.js-scroll-popup-modal,.demo-popup-modal.js-demo-popup-modal{
+    z-index:2147483001;
+    box-sizing:border-box;
+    max-width:calc(100vw - 32px);
+    max-height:calc(100vh - 32px);
+    max-height:calc(100dvh - 32px);
+    overflow:auto;
+    overscroll-behavior:contain;
+    pointer-events:none
+}
+.scroll-popup-modal.js-scroll-popup-modal{
+    width:420px
+}
+.demo-popup-modal.js-demo-popup-modal{
+    width:400px;
+    height:auto
+}
+.demo-popup-inner,.demo-popup-body{
+    height:auto
+}
+.demo-popup-body{
+    min-height:300px
+}
+.scroll-popup-modal.is-active,.demo-popup-modal.is-active{
+    opacity:1!important;
+    visibility:visible!important;
+    pointer-events:auto
+}
+.scroll-popup-modal form,.demo-popup-modal form{
+    visibility:visible!important;
+    opacity:1!important;
+    width:100%;
+    height:auto!important
+}
+.scroll-popup-modal form{
+    display:block!important
+}
+.demo-popup-modal form{
+    display:flex!important
+}
+.scroll-popup-modal input,.demo-popup-modal input{
+    display:block!important;
+    visibility:visible!important;
+    opacity:1!important
+}
+.kb-popup-status:empty{
+    display:none
+}
+.kb-popup-status{
+    font-size:13px;
+    line-height:1.4;
+    overflow-wrap:anywhere
+}
+.kb-popup-unavailable{
+    background:none;
+    border:0;
+    color:#2871f0;
+    text-decoration:underline;
+    font:inherit;
+    cursor:pointer;
+    padding:8px
+}
+@media(max-width:767px){
+    .scroll-popup-modal.js-scroll-popup-modal,.demo-popup-modal.js-demo-popup-modal{
+        left:var(--kb-vv-x,50%);
+        top:var(--kb-vv-y,50%);
+        max-width:calc(var(--kb-vv-w,100vw) - 32px);
+        max-height:calc(var(--kb-vv-h,100dvh) - 32px)
+    }
+    .scroll-popup-modal input,.demo-popup-modal input{
+        font-size:16px;
+        min-height:44px
+    }
+    .scroll-popup-hero img{
+        max-height:180px;
+        object-fit:cover
+    }
+    .demo-popup-body{
+        min-height:0
+    }
+    .demo-popup-close{
+        width:44px;
+        height:44px;
+        top:8px;
+        right:8px
+    }
+}
+@media (max-width:1024px){
+    .kb-mobile-toc{
+        display:block!important;
+        visibility:visible!important;
+        opacity:1!important;
+        width:100%;
+        box-sizing:border-box;
+        position:relative;
+        z-index:1001
+    }
+    .kb-mobile-toc.is-sticky{
+        position:fixed!important;
+        top:70px!important;
+        left:20px;
+        right:20px;
+        width:auto!important;
+        z-index:1100
+    }
+    .kb-mobile-toc-header{
+        display:flex!important;
+        visibility:visible!important;
+        align-items:center;
+        justify-content:space-between
+    }
+    .kb-mobile-toc-header i:empty::after{
+        content:'⌄';
+        font-size:18px
+    }
+    .kb-mobile-toc-header.active+.kb-mobile-toc-content{
+        display:block!important;
+        max-height:min(500px,60vh)!important;
+        overflow-y:auto!important
+    }
+    .kb-mobile-toc .kb-contents-list{
+        max-height:none!important;
+        overflow:visible!important
+    }
+    .scroll-popup-modal.js-scroll-popup-modal.is-active{
+        display:block!important;
+        visibility:visible!important;
+        opacity:1!important;
+        pointer-events:auto!important;
+        position:fixed!important;
+        z-index:2147483001!important
+    }
+    .scroll-popup-overlay.is-active{
+        display:block!important;
+        visibility:visible!important;
+        opacity:1!important
+    }
+    .scroll-popup-modal .scroll-popup-body,.scroll-popup-modal .scroll-popup-input-wrap{
+        display:block!important;
+        visibility:visible!important
+    }
+    .scroll-popup-modal .scroll-popup-btn{
+        display:block!important;
+        visibility:visible!important;
+        width:100%
+    }
+}
+@media(max-width:767px){
+    .scroll-popup-modal.js-scroll-popup-modal{
+        width:420px;
+        max-width:calc(var(--kb-vv-w,100vw) - 32px);
+        max-height:calc(100vh - 32px);
+        max-height:calc(var(--kb-vv-h,100dvh) - 32px);
+        overflow-y:auto
+    }
+    .scroll-popup-modal .scroll-popup-input{
+        font-size:16px!important
+    }
+    .scroll-popup-modal .scroll-popup-hero img{
+        width:100%;
+        height:auto;
+        object-fit:cover
+    }
+}
+@media (max-width:768px){
+    .kb-article-container .kb-article-meta{
+        flex-wrap:wrap!important;
+        min-width:0;
+        max-width:100%;
+        box-sizing:border-box;
+    }
+    .kb-article-container .kb-meta-author,.kb-article-container .kb-meta-info{
+        white-space:normal!important;
+        min-width:0;
+        max-width:100%;
+        overflow-wrap:anywhere;
+    }
+    .kb-article-container .kb-main-content{
+        overflow-x:clip!important;
+    }
+    .kb-mobile-toc.is-sticky{
+        left:20px!important;
+        right:20px!important;
+        width:auto!important;
+    }
+}
+@media only screen and (max-width:767px){
+    .scroll-popup-modal.js-scroll-popup-modal{
+        width:100%;
+        max-width:min(420px,calc(100vw - 32px));
+        left:50%;
+        top:50%;
+        max-height:calc(100vh - 32px);
+        max-height:calc(100dvh - 32px);
+        overflow-y:auto;
+    }
+    .scroll-popup-modal.js-scroll-popup-modal.is-active{
+        display:block!important;
+        transform:translate(-50%,-50%) scale(1)!important;
+        visibility:visible!important;
+        opacity:1!important;
+    }
+    .scroll-popup-modal .scroll-popup-hero img{
+        max-height:none;
+        height:auto;
+        width:100%;
+        object-fit:cover;
+    }
+    .scroll-popup-modal .scroll-popup-input{
+        font-size:14px!important;
+        min-height:0;
+        padding:13px 16px;
+    }
+    .scroll-popup-modal .scroll-popup-body{
+        padding:24px 24px 28px;
+    }
+    .scroll-popup-modal .scroll-popup-title{
+        font-size:17px;
+        line-height:1.45;
+        margin-bottom:20px;
+    }
+    .scroll-popup-modal .scroll-popup-btn{
+        padding:14px 16px;
+        font-size:15px;
+    }
+}
+@media only screen and (max-width:480px){
+    .scroll-popup-modal.js-scroll-popup-modal{
+        border-radius:12px;
+    }
+    .scroll-popup-modal .scroll-popup-body{
+        padding:20px 20px 24px;
+    }
+    .scroll-popup-modal .scroll-popup-title{
+        font-size:15px;
+    }
+}
+.rl-mobile-sidebar{
+    display:none
+}
+.kb-tag{
+    flex:0 0 auto;
+    width:auto;
+    max-width:100%
+}
+.kb-article-body [id]{
+    scroll-margin-top:120px
+}
+@media(max-width:1024px){
+    .rl-mobile-sidebar{
+        display:block;
+        margin:24px 0
+    }
+    .rl-mobile-sidebar .kb-person-cta{
+        max-width:288px
+    }
+}
+</style><style>
+.kb-tags-container{
+    display:flex!important;
+    flex-flow:row wrap!important;
+    gap:8px!important;
+    align-items:flex-start!important;
+    justify-content:flex-start!important
+}
+.kb-tags-container .kb-tag{
+    display:inline-block!important;
+    flex:0 0 auto!important;
+    width:auto!important;
+    padding:8px 16px!important;
+    background:#fff7ed;
+    border:1px solid #ffedd5;
+    border-radius:20px;
+    font-size:12px!important;
+    line-height:1.4!important;
+    color:#9a3412;
+    font-weight:600;
+    text-decoration:none;
+    transition:all .3s ease;
+    cursor:pointer
+}
+.kb-tags-container .kb-tag:hover{
+    background:#ffedd5;
+    transform:translateY(-1px)
+}
+.kb-tags-container .kb-tag.tag-green{
+    background:#f0fdf4;
+    color:#166534;
+    border-color:#dcfce7
+}
+.kb-tags-container .kb-tag.tag-green:hover{
+    background:#dcfce7
+}
+</style>
+<div class="kb-article-container centered" id="reverse-logistics-blog">
+<div class="kb-article-top">
 <nav aria-label="Breadcrumb" class="breadcrumb-nav">
 <a href="https://www.bepragma.ai">Home</a>
 <span class="breadcrumb-sep">&gt;</span>
@@ -9,16 +2288,85 @@
 <span class="breadcrumb-sep">&gt;</span>
 <span class="breadcrumb-current">Reverse Logistics Cost Optimisation for Scaling D2C Brands</span>
 </nav>
-</div><div class="kb-article-layout"><aside class="kb-sidebar-left"><div class="kb-contents-title">Contents</div><ul class="kb-contents-list"><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-6">What Reverse Logistics Cost Should Include</a><ul class="kb-sub-list"><li><a href="#item-11">Separate Return Freight From Processing Costs</a></li><li><a href="#item-14">Measure Inventory Recovery Alongside Return Spend</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-19">Cost Modelling for an Auditable Return Decision</a><ul class="kb-sub-list"><li><a href="#item-24">Define the Inputs Before Comparing Return Routes</a></li><li><a href="#item-28">Illustrative Cost Modelling for a Regional Return Route</a></li><li><a href="#item-36">Break Even Volume for the Regional Route</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-40">Return Shipping Optimisation Through Pickup and Carrier Rules</a><ul class="kb-sub-list"><li><a href="#item-43">Reduce Failed Return Pickups With Clear Coordination</a></li><li><a href="#item-47">Consolidate Return Items Only When the Parcel Economics Work</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-51">Warehouse Routing Based on Recovery Value and Capacity</a><ul class="kb-sub-list"><li><a href="#item-54">Match Return Condition to Warehouse Capabilities</a></li><li><a href="#item-61">Track Time to Saleable Inventory Across the Whole Route</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-65">Return Resolution Choices That Protect Recovery Economics</a><ul class="kb-sub-list"><li><a href="#item-68">Compare Returnless Refunds With Expected Recovery Value</a></li><li><a href="#item-72">Evaluate Exchanges and Store Credit After Fulfilment Costs</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-76">How Pragma RMS Supports Reverse Logistics Cost Control</a><ul class="kb-sub-list"><li><a href="#item-78">Return Shipping Optimisation With Configurable Routing</a></li><li><a href="#item-84">Return Policy Controls and Media Based QC</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-91">To Wrap It Up</a><ul class="kb-sub-list"></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-98">FAQs</a><ul class="kb-sub-list"></ul></li></ul></aside><main class="kb-main-content"><div class="kb-main-image-wrapper"><img src="ASSET_1_URL" alt="Reverse Logistics Cost Optimisation for Scaling D2C Brands" loading="eager"></div><div class="kb-article-meta">
+</div>
+<div class="kb-article-layout">
+<aside class="kb-sidebar-left">
+<div class="kb-contents-title">Contents</div>
+<ul class="kb-contents-list">
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-6">What Reverse Logistics Cost Should Include</a>
+<ul class="kb-sub-list">
+<li><a href="#item-11">Separate Return Freight From Processing Costs</a>
+</li>
+<li><a href="#item-14">Measure Inventory Recovery Alongside Return Spend</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-19">Cost Modelling for an Auditable Return Decision</a>
+<ul class="kb-sub-list">
+<li><a href="#item-24">Define the Inputs Before Comparing Return Routes</a>
+</li>
+<li><a href="#item-28">Illustrative Cost Modelling for a Regional Return Route</a>
+</li>
+<li><a href="#item-36">Break Even Volume for the Regional Route</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-40">Return Shipping Optimisation Through Pickup and Carrier Rules</a>
+<ul class="kb-sub-list">
+<li><a href="#item-43">Reduce Failed Return Pickups With Clear Coordination</a>
+</li>
+<li><a href="#item-47">Consolidate Return Items Only When the Parcel Economics Work</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-51">Warehouse Routing Based on Recovery Value and Capacity</a>
+<ul class="kb-sub-list">
+<li><a href="#item-54">Match Return Condition to Warehouse Capabilities</a>
+</li>
+<li><a href="#item-61">Track Time to Saleable Inventory Across the Whole Route</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-65">Return Resolution Choices That Protect Recovery Economics</a>
+<ul class="kb-sub-list">
+<li><a href="#item-68">Compare Returnless Refunds With Expected Recovery Value</a>
+</li>
+<li><a href="#item-72">Evaluate Exchanges and Store Credit After Fulfilment Costs</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-76">How Pragma RMS Supports Reverse Logistics Cost Control</a>
+<ul class="kb-sub-list">
+<li><a href="#item-78">Return Shipping Optimisation With Configurable Routing</a>
+</li>
+<li><a href="#item-84">Return Policy Controls and Media Based QC</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-91">To Wrap It Up</a>
+<ul class="kb-sub-list">
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-98">FAQs</a>
+<ul class="kb-sub-list">
+</ul>
+</li>
+</ul>
+</aside><main class="kb-main-content">
+<div class="kb-main-image-wrapper">
+<img alt="Reverse Logistics Cost Optimisation for Scaling D2C Brands" loading="eager" src="assets/blog-image-1.png"/>
+</div>
+<div class="kb-article-meta">
 <div class="kb-meta-author"><strong>Hari Prasaath</strong> · Product &amp; Growth Manager, Founder’s Office.</div>
 <div class="kb-meta-info">28 November 2026 | 9 min read</div>
-</div><div class="kb-summary-box">
+</div>
+<div class="kb-summary-box">
 <div class="kb-summary-text"><span>Summarise</span> this article with</div>
 <div class="kb-ai-buttons">
 <a class="kb-ai-btn js-ai-summarise" data-ai="chatgpt" data-base="https://chatgpt.com/" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">
-<img alt="ChatGPT" src="https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/69f600f6c7abdcabc4b8c594_ChatGPT-Logo%201.png"/>
+<img alt="ChatGPT" src="https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/69f600f6c7abdcabc4b8c594_ChatGPT-Logo%201.png">
                                 ChatGPT
-                            </a>
+                            </img></a>
 <a class="kb-ai-btn js-ai-summarise" data-ai="perplexity" data-base="https://www.perplexity.ai/search" href="https://www.perplexity.ai/search" rel="noopener noreferrer" target="_blank">
 <img alt="Perplexity" src="https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/69f600f666330c2eadfffc9e_Perplexity_AI_Turquoise_on_White%201.png"/>
                                 Perplexity
@@ -32,7 +2380,72 @@
                                 Grok
                             </a>
 </div>
-</div><div class="kb-mobile-toc"><button class="kb-mobile-toc-header js-kb-toc-toggle" type="button" aria-expanded="false"><span>Table of Contents</span><i class="icon-chevron-down"></i></button><div class="kb-mobile-toc-content"><ul class="kb-contents-list"><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-6">What Reverse Logistics Cost Should Include</a><ul class="kb-sub-list"><li><a href="#item-11">Separate Return Freight From Processing Costs</a></li><li><a href="#item-14">Measure Inventory Recovery Alongside Return Spend</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-19">Cost Modelling for an Auditable Return Decision</a><ul class="kb-sub-list"><li><a href="#item-24">Define the Inputs Before Comparing Return Routes</a></li><li><a href="#item-28">Illustrative Cost Modelling for a Regional Return Route</a></li><li><a href="#item-36">Break Even Volume for the Regional Route</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-40">Return Shipping Optimisation Through Pickup and Carrier Rules</a><ul class="kb-sub-list"><li><a href="#item-43">Reduce Failed Return Pickups With Clear Coordination</a></li><li><a href="#item-47">Consolidate Return Items Only When the Parcel Economics Work</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-51">Warehouse Routing Based on Recovery Value and Capacity</a><ul class="kb-sub-list"><li><a href="#item-54">Match Return Condition to Warehouse Capabilities</a></li><li><a href="#item-61">Track Time to Saleable Inventory Across the Whole Route</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-65">Return Resolution Choices That Protect Recovery Economics</a><ul class="kb-sub-list"><li><a href="#item-68">Compare Returnless Refunds With Expected Recovery Value</a></li><li><a href="#item-72">Evaluate Exchanges and Store Credit After Fulfilment Costs</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-76">How Pragma RMS Supports Reverse Logistics Cost Control</a><ul class="kb-sub-list"><li><a href="#item-78">Return Shipping Optimisation With Configurable Routing</a></li><li><a href="#item-84">Return Policy Controls and Media Based QC</a></li></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-91">To Wrap It Up</a><ul class="kb-sub-list"></ul></li><li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-98">FAQs</a><ul class="kb-sub-list"></ul></li></ul></div></div><div class="kb-tldr-box">
+</div>
+<div class="kb-mobile-toc"><button aria-expanded="false" class="kb-mobile-toc-header js-kb-toc-toggle" type="button"><span>Table of Contents</span><i class="icon-chevron-down"></i></button>
+<div class="kb-mobile-toc-content">
+<ul class="kb-contents-list">
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-6">What Reverse Logistics Cost Should Include</a>
+<ul class="kb-sub-list">
+<li><a href="#item-11">Separate Return Freight From Processing Costs</a>
+</li>
+<li><a href="#item-14">Measure Inventory Recovery Alongside Return Spend</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-19">Cost Modelling for an Auditable Return Decision</a>
+<ul class="kb-sub-list">
+<li><a href="#item-24">Define the Inputs Before Comparing Return Routes</a>
+</li>
+<li><a href="#item-28">Illustrative Cost Modelling for a Regional Return Route</a>
+</li>
+<li><a href="#item-36">Break Even Volume for the Regional Route</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-40">Return Shipping Optimisation Through Pickup and Carrier Rules</a>
+<ul class="kb-sub-list">
+<li><a href="#item-43">Reduce Failed Return Pickups With Clear Coordination</a>
+</li>
+<li><a href="#item-47">Consolidate Return Items Only When the Parcel Economics Work</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-51">Warehouse Routing Based on Recovery Value and Capacity</a>
+<ul class="kb-sub-list">
+<li><a href="#item-54">Match Return Condition to Warehouse Capabilities</a>
+</li>
+<li><a href="#item-61">Track Time to Saleable Inventory Across the Whole Route</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-65">Return Resolution Choices That Protect Recovery Economics</a>
+<ul class="kb-sub-list">
+<li><a href="#item-68">Compare Returnless Refunds With Expected Recovery Value</a>
+</li>
+<li><a href="#item-72">Evaluate Exchanges and Store Credit After Fulfilment Costs</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-76">How Pragma RMS Supports Reverse Logistics Cost Control</a>
+<ul class="kb-sub-list">
+<li><a href="#item-78">Return Shipping Optimisation With Configurable Routing</a>
+</li>
+<li><a href="#item-84">Return Policy Controls and Media Based QC</a>
+</li>
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-91">To Wrap It Up</a>
+<ul class="kb-sub-list">
+</ul>
+</li>
+<li class="kb-has-submenu"><a class="kb-submenu-title" href="#item-98">FAQs</a>
+<ul class="kb-sub-list">
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div class="kb-tldr-box">
 <div class="kb-tldr-header">
 <div class="kb-tldr-icon">
 <img alt="Sparkle" src="https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/69f600f6f9478d1fc3ca3853_ai.png"/>
@@ -42,13 +2455,243 @@
 <p class="kb-tldr-summary">Measure return costs consistently, then test pickup and warehouse changes against recovery value. Expand changes only when realised benefits cover their additional costs.</p>
 <div class="kb-takeaways-block">
 <h4 class="kb-takeaways-title">Key Takeaways:</h4>
-<ul class="kb-takeaways-list"><li>Define the cost unit: Compare like-for-like returns and count each cost once.</li><li>Test the assumptions: Use observed benefits to assess route break-even volume.</li><li>Check parcel economics: Consolidate only when contracted charges favour it.</li><li>Match warehouse capability: Include inspection, demand and onward transfers.</li><li>Compare recovery options: Assess returnless resolutions using net recovery value.</li></ul>
+<ul class="kb-takeaways-list">
+<li>Define the cost unit: Compare like-for-like returns and count each cost once.</li>
+<li>Test the assumptions: Use observed benefits to assess route break-even volume.</li>
+<li>Check parcel economics: Consolidate only when contracted charges favour it.</li>
+<li>Match warehouse capability: Include inspection, demand and onward transfers.</li>
+<li>Compare recovery options: Assess returnless resolutions using net recovery value.</li>
+</ul>
 </div>
-</div><div class="kb-article-body"><h1>Reverse Logistics Cost Optimisation for Scaling D2C Brands</h1><p>Reducing reverse logistics cost starts with measuring the full cost of recovering each item, then choosing a pickup and warehouse route that preserves its resale value. <strong>Cost per recovered item</strong> is a more useful starting point than the courier invoice alone.</p><p>For a direct-to-consumer (D2C) brand, a returned shirt can create several tasks: arranging collection, answering pickup queries, inspecting the parcel and making the item available for sale again. A cheaper shipment offers little benefit if the item waits in a warehouse queue or needs another transfer.</p><p>This guide, Reverse Logistics Cost Optimisation for Scaling D2C Brands, explains how cost modelling, return shipping optimisation and warehouse routing work together. It includes an illustrative calculation, practical routing checks and a way to test whether a proposed change covers its additional operating costs.</p><h2 id="item-6">What Reverse Logistics Cost Should Include</h2><p>Reverse logistics cost includes transport, failed-pickup charges where contracted, receiving, inspection, repackaging and inventory recovery losses. Build the calculation around a defined outcome: an item returned to saleable stock, sent for repair or resolved through another approved route.</p><p>Keep customer-initiated returns separate from return to origin (RTO), where an undelivered order comes back. They have different triggers and may incur different charges. An RTO does not establish that the customer had no intention to buy. For the wider workflow around approvals and refunds, Pragma’s <a class="kb-body-link" href="https://bepragma.ai/blogs/returns-management-process">returns management process</a> provides useful background.</p><div class="kb-main-image-wrapper"><img src="ASSET_9_URL" alt="Return costs span freight, handling, packaging, holding and recovery." loading="lazy"></div><p>Return costs span freight, handling, packaging, holding and recovery.</p><h3 id="item-11">Separate Return Freight From Processing Costs</h3><p>Start with the contracted reverse freight charge, then add each cost only once. Check whether fuel surcharges, reattempts, cancellation and collection fees are included or billed separately. Use your actual carrier agreement instead of assuming a standard Indian rate.</p><p>Warehouse costs need the same discipline. Record receiving and quality control (QC) time, labour rates, replacement packaging and any refurbishment work. <strong>Released labour capacity</strong> is useful, but becomes a cash saving only when staffing, overtime or outsourced charges actually change.</p><h3 id="item-14">Measure Inventory Recovery Alongside Return Spend</h3><p>Track how long a returned stock keeping unit (SKU) remains unavailable and what condition it reaches the warehouse in. Separate the financing cost of holding stock from damage, expected markdowns and disposal losses.</p><p>Cost and recoverable value answer different questions. The <a class="kb-body-link" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/">IFRS Foundation’s IAS 2 overview</a> distinguishes inventory cost from net realisable value, which considers expected selling proceeds after relevant completion and selling costs. For a return decision, estimate what the specific item can recover; its original manufacturing cost alone is insufficient.</p><h2 id="item-19">Cost Modelling for an Auditable Return Decision</h2><p>Use a consistent unit before comparing routes. For the example below, the unit is one collected, single-item return taken through inspection and disposition. If your dashboard reports cost per request, include failed and cancelled requests consistently rather than comparing that figure with cost per completed return.</p><p>A practical operating model is:</p><p><strong>Expected cost per return</strong> = freight + expected chargeable pickup retries + handling + replacement packaging + holding cost + expected recovery loss.</p><p>Add other relevant costs, such as refurbishment, support or disposal, when they differ between options. Keep refund amounts and replacement dispatch costs visible in a separate resolution comparison. Pragma’s <a class="kb-body-link" href="https://www.bepragma.ai/blogs/e-commerce-return-kpis">return KPI guide</a> explains the broader measurement context; the model here concentrates on costs that change with the proposed route.</p><h3 id="item-24">Define the Inputs Before Comparing Return Routes</h3><p>Calculate expected retry cost as expected chargeable failed attempts per return multiplied by the contracted fee per attempt. A failed-pickup percentage alone is insufficient when a request can generate several billed attempts.</p><p>For planning, holding cost can be estimated as inventory cost × annual capital rate × unavailable days ÷ 365. Estimate recovery loss separately as the probability of a specified loss multiplied by its rupee amount. These are decision-model assumptions, not an instruction for financial reporting.</p><p>Use the same tax basis for both routes. The example excludes taxes; reconcile recoverable and non-recoverable taxes with finance before applying it to invoices. Avoid counting a markdown again if it is already reflected in your recovery-value estimate.</p><h3 id="item-28">Illustrative Cost Modelling for a Regional Return Route</h3><p>Assume a single apparel item with an inventory cost of ₹450. Compare an existing central route with a proposed regional route. <strong>All inputs below are hypothetical</strong>, not Indian industry averages, customer results or Pragma performance claims.</p><p>Assume the regional quote lowers freight from ₹125 to ₹72. Expected chargeable failed attempts fall from 0.5 to 0.2 per return at ₹35 each. A standardised receiving process is assumed to lower handling from ₹45 to ₹35; packaging stays at ₹28 because routing alone does not establish a packaging saving.</p><p>Assume unavailable time falls from 14 to four days, using a 20% annual capital rate. For simplicity, expected markdown loss is modelled as a ₹100 loss with a 20% probability on the central route and a 10% probability on the regional route. These changes would need testing in a real operation.</p><div class="kb-main-image-wrapper"><img src="ASSET_32_URL" alt="Illustrative reverse logistics cost modelling comparison" loading="lazy"></div><p>Illustrative reverse logistics cost modelling comparison</p><p>Holding cost is ₹450 × 20% × 14 ÷ 365 = ₹3.45 for the central route and ₹450 × 20% × 4 ÷ 365 = ₹0.99 for the regional route. Expected markdown loss is 20% × ₹100 = ₹20 and 10% × ₹100 = ₹10 respectively.</p><p>Using the displayed rounded totals, the modelled difference is <strong>₹85.96 per return</strong>, or approximately 36.0% of the central-route cost. This result belongs only to these assumptions. It combines operating costs and estimated economic losses, so it is not automatically cash profit.</p><h4 id="item-36">Break Even Volume for the Regional Route</h4><p>If the change adds an assumed ₹1.2 lakh per month in software, regional handling commitments and other fixed costs, divide ₹120,000 by ₹85.96. The model reaches break-even at approximately <strong>1,396 eligible returns per month</strong>, provided all modelled benefits are realised and no additional variable costs arise.</p><p>At an assumed 6,000 comparable returns, the gross modelled difference is ₹515,760. Subtracting ₹120,000 leaves ₹395,760 before any further costs and taxes. If only freight savings of ₹53 per return are realised, the same fixed cost instead requires about 2,265 returns. Recalculate with the benefits your pilot actually demonstrates.</p><h2 id="item-40">Return Shipping Optimisation Through Pickup and Carrier Rules</h2><p>Choose a carrier using reverse-pickup performance for the relevant pincode, parcel type and service requirement. A low quote is useful only when collection, tracking and delivery to the receiving facility meet your needs.</p><p>Pragma’s <a class="kb-body-link" href="https://www.bepragma.ai/blogs/carrier-selection-model">carrier selection model</a> discusses evaluating partners by product, location and period. Apply that principle to reverse-specific data rather than treating strong forward delivery performance as proof of reliable return pickups.</p><h3 id="item-43">Reduce Failed Return Pickups With Clear Coordination</h3><p>A non-pickup report (NPR) records an unsuccessful collection. Review its reason, the customer’s account and any available attempt evidence before deciding what happened. Do not assume every failed pickup is chargeable or that a disputed attempt proves deliberate misconduct.</p><p>Give the customer clear packaging instructions and a supported way to confirm or change collection arrangements. After a failed attempt, assign an owner to contact the customer or carrier and decide whether to retry, correct details or cancel the request.</p><p>Use <strong>chargeable attempts per completed return</strong> alongside pickup success and support contacts. This makes it easier to distinguish a service problem from a billing problem. Pragma’s <a class="kb-body-link" href="https://bepragma.ai/blogs/return-pickup-orchestration-optimising-routes">same-city pickup orchestration guide</a> covers scheduling and local collection coordination in more detail.</p><h3 id="item-47">Consolidate Return Items Only When the Parcel Economics Work</h3><p>Combining eligible items under one airway bill (AWB) can avoid duplicate shipment charges, but a larger parcel may enter a higher billed-weight slab. Check dimensions, weight, packaging, destination and item compatibility before approving consolidation.</p><p>For example, <a class="kb-body-link" href="https://www.indiapost.gov.in/mailproducts/premiumservices/businessparcel">India Post Parcel Contractual</a> determines tariff using gross or volumetric weight, whichever is higher. This is a specific service example, not a reverse-pickup rate card for all carriers. Compare combined and separate parcels using your own contracted terms instead of assuming a fixed consolidation saving.</p><h2 id="item-51">Warehouse Routing Based on Recovery Value and Capacity</h2><p>Warehouse routing should select a facility that can process the item and support its next use. <strong>The nearest warehouse may need another transfer</strong> if it lacks inspection equipment, saleable-stock access or demand for the returned SKU.</p><p>Estimate freight, receiving cost, queue time, recovery value and any onward movement for each feasible destination. The table below is a decision aid, not a prescribed network design or a restocking-time promise.</p><h3 id="item-54">Match Return Condition to Warehouse Capabilities</h3><p>Keep uncertain-condition items quarantined until the appropriate inspection is complete. A customer photograph may support triage without establishing that an item is safe or ready for resale.</p><div class="kb-main-image-wrapper"><img src="ASSET_56_URL" alt="Warehouse routing checks for returned inventory" loading="lazy"></div><p>Warehouse routing checks for returned inventory</p><p>Pragma’s <a class="kb-body-link" href="https://www.bepragma.ai/blogs/sku-level-return-policy-free-returns">SKU-level return policy guide</a> explores how product characteristics and recoverability affect return decisions. Use those distinctions to set routing rules, rather than applying one destination to every category.</p><div class="kb-main-image-wrapper"><img src="ASSET_59_URL" alt="Warehouse routing decisions for ecommerce returns" loading="lazy"></div><p>Warehouse routing decisions for ecommerce returns</p><h3 id="item-61">Track Time to Saleable Inventory Across the Whole Route</h3><p>For this guide, time to saleable inventory means elapsed time from courier collection to inspected stock becoming available for sale. Record collection, warehouse arrival, inspection completion and inventory activation separately.</p><p>This shows whether delay comes from transport, receiving or system updates. Track repair and disposal outcomes separately so faster closure of unsaleable returns does not appear as faster restocking. Measure regional performance before promising shorter customer refund or exchange timelines.</p><h2 id="item-65">Return Resolution Choices That Protect Recovery Economics</h2><p>Resolve the customer’s request while deciding whether physical recovery is worthwhile. Refund eligibility, item recovery and abuse review are related decisions, but a low-value item or frequent-return history should not automatically determine all three.</p><p>Use clear policies and an escalation path for disputed cases. Pragma’s explanation of <a class="kb-body-link" href="https://www.bepragma.ai/blogs/replacement-vs-exchanges-vs-refunds">refunds, exchanges and replacements</a> provides the customer-resolution distinctions; the financial comparison below focuses on incremental recovery costs.</p><h3 id="item-68">Compare Returnless Refunds With Expected Recovery Value</h3><p>Consider a hypothetical item whose expected sale or salvage proceeds, after selling costs, are ₹90. If collecting and preparing it costs another ₹120, physical recovery has an expected shortfall of ₹30. A returnless resolution may be worth considering, subject to the applicable policy, evidence and safe handling requirements.</p><p>Use <strong>expected net recovery value</strong>, rather than the original manufacturing cost, for this comparison. Exclude sunk costs common to both choices. Include any difference in refunds, credits, disposal or replacement costs, and avoid deducting the same recovery loss twice.</p><p>Media uploads can assist review, but do not prove automated defect recognition. Use proportionate checks and manual escalation when evidence is unclear; a first purchase or high return count alone is insufficient to establish abuse.</p><h3 id="item-72">Evaluate Exchanges and Store Credit After Fulfilment Costs</h3><p>An exchange can preserve a customer relationship, while store credit can defer a cash refund when the customer accepts it. Compare the complete resolution cost, including replacement stock, dispatch, incentives and support.</p><p>For example, offering ₹1,100 credit instead of a ₹1,000 refund creates an additional ₹100 face-value incentive and a future redemption obligation. This hypothetical offer does not establish retained accounting revenue or improved profit. Let finance assess the treatment and measure redemption economics before expanding the incentive.</p><h2 id="item-76">How Pragma RMS Supports Reverse Logistics Cost Control</h2><p><a class="kb-body-link" href="https://www.bepragma.ai/product/rms">Pragma Return Management System (RMS)</a> connects return rules with reverse-shipment workflows. Its configurable controls can support the cost and routing decisions described here, while results depend on carrier contracts, warehouse operations and implementation.</p><h3 id="item-78">Return Shipping Optimisation With Configurable Routing</h3><p>Pragma RMS helps optimise reverse logistics through flexible, rules-based shipping tools:</p><ul><li><strong>Automated Courier Allocation:</strong> Assigns shipments based on pincode serviceability and performance.</li><li><strong>Dynamic Warehouse Mapping:</strong> Routes returned items to the nearest, original source, or custom fulfilment center.</li><li><strong>Streamlined AWB Workflows:</strong> Supports automated reverse AWBs and multi-item consolidation under a single AWB.</li></ul><p><strong>Extensive Integration Coverage:</strong> Connects with <strong>over 65 courier partners</strong> across forward, return, and exchange logistics network operations.</p><h3 id="item-84">Return Policy Controls and Media Based QC</h3><p>Pragma RMS provides key governance and automation capabilities to keep return management efficient and secure:</p><ul><li><strong>Granular Policy Configurations:</strong> Set up custom return windows, SKU-level eligibility, and nested return reason trees.</li><li><strong>Media-Based Quality Control:</strong> Require photo or video evidence before approving return requests to verify item conditions.</li><li><strong>NPR &amp; Communication Management:</strong> Actively manage non-pickup reports and coordinate customer re-attempt communications.</li></ul><p><strong>System Sync &amp; Orchestration:</strong> Enable two-way synchronization with Order Management Systems (OMS) and Warehouse Management Systems (WMS).</p><h2 id="item-91">To Wrap It Up</h2><p>Start reverse logistics cost control with one return cohort and a consistent cost definition. Use return shipping optimisation and warehouse routing to address the largest avoidable expense, then check whether the resulting recovery benefit covers the extra costs.</p><p>Run a comparable pilot before expanding the change. Review pickup completion, inspected recovery value, time to saleable stock and customer resolution together. A route earns wider adoption when those observed results support its economics, rather than when a model alone predicts a saving.</p><div class="kb-main-image-wrapper"><img src="ASSET_94_URL" alt="Blog author Hari Prasaath" loading="lazy"></div><div class="kb-main-image-wrapper"><img src="ASSET_95_URL" alt="Pragma D2C Operating System for Indian Ecommerce Brands" loading="lazy"></div><p>Pragma D2C Operating System for Indian Ecommerce Brands</p><h2 id="item-98">FAQs (Frequently Asked Questions On Reverse Logistics Cost Optimisation for Scaling D2C Brands)</h2><h3 id="item-99">1. How should a D2C brand calculate reverse logistics cost?</h3><p>Define the unit first, then add freight, chargeable retries, handling, packaging and relevant inventory recovery losses. Use contracted charges and observed operating data; the illustrative figures in this guide are not industry averages.</p><h3 id="item-101">2. When does return shipping optimisation justify its additional cost?</h3><p>It is worthwhile when realised benefits across eligible returns exceed additional variable and fixed costs. Compare similar return cohorts and distinguish lower cash expenses from released labour capacity or estimated recovery benefits.</p><h3 id="item-103">3. Should warehouse routing always choose the nearest hub?</h3><p>No. The hub must have suitable inspection capability, capacity, stock-system access and demand for the item. Include any onward transfer before comparing a regional route with central processing.</p><h3 id="item-105">4. How does cost modelling handle repeated failed pickups?</h3><p>Multiply expected chargeable failed attempts per return by the contracted fee per attempt. Use attempt counts rather than a failed-request percentage when the same request can incur several billed retries.</p><h3 id="item-107">5. Does putting several return items under one AWB always save money?</h3><p>No. A combined parcel can move into a higher billed-weight slab or need different packaging. Compare the complete contracted cost of combined and separate shipments, including destination and item-handling constraints.</p><h3 id="item-109">6. When is a returnless refund worth considering?</h3><p>Consider it when expected net recovery proceeds do not cover incremental collection and processing costs, after comparing other resolution costs. Apply the relevant policy, evidence checks and an escalation route for unclear cases.</p><h3 id="item-111">7. Does Pragma RMS automatically verify defects from customer photos?</h3><p>Pragma RMS supports photo and video uploads for media-based QC. That capability alone does not establish automated SKU recognition or defect verification; confirm any additional automation separately before relying on it.</p><div class="kb-highlight-box" id="item-cta">
+</div>
+<div class="kb-article-body">
+<h1>Reverse Logistics Cost Optimisation for Scaling D2C Brands</h1>
+<p>Reducing reverse logistics cost starts with measuring the full cost of recovering each item, then choosing a pickup and warehouse route that preserves its resale value. <strong>Cost per recovered item</strong> is a more useful starting point than the courier invoice alone.</p>
+<p>For a direct-to-consumer (D2C) brand, a returned shirt can create several tasks: arranging collection, answering pickup queries, inspecting the parcel and making the item available for sale again. A cheaper shipment offers little benefit if the item waits in a warehouse queue or needs another transfer.</p>
+<p>This guide, Reverse Logistics Cost Optimisation for Scaling D2C Brands, explains how cost modelling, return shipping optimisation and warehouse routing work together. It includes an illustrative calculation, practical routing checks and a way to test whether a proposed change covers its additional operating costs.</p>
+<h2 id="item-6">What Reverse Logistics Cost Should Include</h2>
+<p>Reverse logistics cost includes transport, failed-pickup charges where contracted, receiving, inspection, repackaging and inventory recovery losses. Build the calculation around a defined outcome: an item returned to saleable stock, sent for repair or resolved through another approved route.</p>
+<p>Keep customer-initiated returns separate from return to origin (RTO), where an undelivered order comes back. They have different triggers and may incur different charges. An RTO does not establish that the customer had no intention to buy. For the wider workflow around approvals and refunds, Pragma’s <a class="kb-body-link" href="https://bepragma.ai/blogs/returns-management-process">returns management process</a> provides useful background.</p>
+<div class="kb-main-image-wrapper">
+<img alt="Return costs span freight, handling, packaging, holding and recovery." loading="lazy" src="assets/blog-image-7.png"/>
+</div>
+<p>Return costs span freight, handling, packaging, holding and recovery.</p>
+<h3 id="item-11">Separate Return Freight From Processing Costs</h3>
+<p>Start with the contracted reverse freight charge, then add each cost only once. Check whether fuel surcharges, reattempts, cancellation and collection fees are included or billed separately. Use your actual carrier agreement instead of assuming a standard Indian rate.</p>
+<p>Warehouse costs need the same discipline. Record receiving and quality control (QC) time, labour rates, replacement packaging and any refurbishment work. <strong>Released labour capacity</strong> is useful, but becomes a cash saving only when staffing, overtime or outsourced charges actually change.</p>
+<h3 id="item-14">Measure Inventory Recovery Alongside Return Spend</h3>
+<p>Track how long a returned stock keeping unit (SKU) remains unavailable and what condition it reaches the warehouse in. Separate the financing cost of holding stock from damage, expected markdowns and disposal losses.</p>
+<p>Cost and recoverable value answer different questions. The <a class="kb-body-link" href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/">IFRS Foundation’s IAS 2 overview</a> distinguishes inventory cost from net realisable value, which considers expected selling proceeds after relevant completion and selling costs. For a return decision, estimate what the specific item can recover; its original manufacturing cost alone is insufficient.</p>
+<h2 id="item-19">Cost Modelling for an Auditable Return Decision</h2>
+<p>Use a consistent unit before comparing routes. For the example below, the unit is one collected, single-item return taken through inspection and disposition. If your dashboard reports cost per request, include failed and cancelled requests consistently rather than comparing that figure with cost per completed return.</p>
+<p>A practical operating model is:</p>
+<p><strong>Expected cost per return</strong> = freight + expected chargeable pickup retries + handling + replacement packaging + holding cost + expected recovery loss.</p>
+<p>Add other relevant costs, such as refurbishment, support or disposal, when they differ between options. Keep refund amounts and replacement dispatch costs visible in a separate resolution comparison. Pragma’s <a class="kb-body-link" href="https://www.bepragma.ai/blogs/e-commerce-return-kpis">return KPI guide</a> explains the broader measurement context; the model here concentrates on costs that change with the proposed route.</p>
+<h3 id="item-24">Define the Inputs Before Comparing Return Routes</h3>
+<p>Calculate expected retry cost as expected chargeable failed attempts per return multiplied by the contracted fee per attempt. A failed-pickup percentage alone is insufficient when a request can generate several billed attempts.</p>
+<p>For planning, holding cost can be estimated as inventory cost × annual capital rate × unavailable days ÷ 365. Estimate recovery loss separately as the probability of a specified loss multiplied by its rupee amount. These are decision-model assumptions, not an instruction for financial reporting.</p>
+<p>Use the same tax basis for both routes. The example excludes taxes; reconcile recoverable and non-recoverable taxes with finance before applying it to invoices. Avoid counting a markdown again if it is already reflected in your recovery-value estimate.</p>
+<h3 id="item-28">Illustrative Cost Modelling for a Regional Return Route</h3>
+<p>Assume a single apparel item with an inventory cost of ₹450. Compare an existing central route with a proposed regional route. <strong>All inputs below are hypothetical</strong>, not Indian industry averages, customer results or Pragma performance claims.</p>
+<p>Assume the regional quote lowers freight from ₹125 to ₹72. Expected chargeable failed attempts fall from 0.5 to 0.2 per return at ₹35 each. A standardised receiving process is assumed to lower handling from ₹45 to ₹35; packaging stays at ₹28 because routing alone does not establish a packaging saving.</p>
+<p>Assume unavailable time falls from 14 to four days, using a 20% annual capital rate. For simplicity, expected markdown loss is modelled as a ₹100 loss with a 20% probability on the central route and a 10% probability on the regional route. These changes would need testing in a real operation.</p>
+<div class="kb-main-image-wrapper">
+<img alt="Illustrative reverse logistics cost modelling comparison" loading="lazy" src="assets/blog-image-8.png"/>
+</div>
+<p>Illustrative reverse logistics cost modelling comparison</p>
+<p>Holding cost is ₹450 × 20% × 14 ÷ 365 = ₹3.45 for the central route and ₹450 × 20% × 4 ÷ 365 = ₹0.99 for the regional route. Expected markdown loss is 20% × ₹100 = ₹20 and 10% × ₹100 = ₹10 respectively.</p>
+<p>Using the displayed rounded totals, the modelled difference is <strong>₹85.96 per return</strong>, or approximately 36.0% of the central-route cost. This result belongs only to these assumptions. It combines operating costs and estimated economic losses, so it is not automatically cash profit.</p>
+<h4 id="item-36">Break Even Volume for the Regional Route</h4>
+<p>If the change adds an assumed ₹1.2 lakh per month in software, regional handling commitments and other fixed costs, divide ₹120,000 by ₹85.96. The model reaches break-even at approximately <strong>1,396 eligible returns per month</strong>, provided all modelled benefits are realised and no additional variable costs arise.</p>
+<p>At an assumed 6,000 comparable returns, the gross modelled difference is ₹515,760. Subtracting ₹120,000 leaves ₹395,760 before any further costs and taxes. If only freight savings of ₹53 per return are realised, the same fixed cost instead requires about 2,265 returns. Recalculate with the benefits your pilot actually demonstrates.</p>
+<h2 id="item-40">Return Shipping Optimisation Through Pickup and Carrier Rules</h2>
+<p>Choose a carrier using reverse-pickup performance for the relevant pincode, parcel type and service requirement. A low quote is useful only when collection, tracking and delivery to the receiving facility meet your needs.</p>
+<p>Pragma’s <a class="kb-body-link" href="https://www.bepragma.ai/blogs/carrier-selection-model">carrier selection model</a> discusses evaluating partners by product, location and period. Apply that principle to reverse-specific data rather than treating strong forward delivery performance as proof of reliable return pickups.</p>
+<h3 id="item-43">Reduce Failed Return Pickups With Clear Coordination</h3>
+<p>A non-pickup report (NPR) records an unsuccessful collection. Review its reason, the customer’s account and any available attempt evidence before deciding what happened. Do not assume every failed pickup is chargeable or that a disputed attempt proves deliberate misconduct.</p>
+<p>Give the customer clear packaging instructions and a supported way to confirm or change collection arrangements. After a failed attempt, assign an owner to contact the customer or carrier and decide whether to retry, correct details or cancel the request.</p>
+<p>Use <strong>chargeable attempts per completed return</strong> alongside pickup success and support contacts. This makes it easier to distinguish a service problem from a billing problem. Pragma’s <a class="kb-body-link" href="https://bepragma.ai/blogs/return-pickup-orchestration-optimising-routes">same-city pickup orchestration guide</a> covers scheduling and local collection coordination in more detail.</p>
+<h3 id="item-47">Consolidate Return Items Only When the Parcel Economics Work</h3>
+<p>Combining eligible items under one airway bill (AWB) can avoid duplicate shipment charges, but a larger parcel may enter a higher billed-weight slab. Check dimensions, weight, packaging, destination and item compatibility before approving consolidation.</p>
+<p>For example, <a class="kb-body-link" href="https://www.indiapost.gov.in/mailproducts/premiumservices/businessparcel">India Post Parcel Contractual</a> determines tariff using gross or volumetric weight, whichever is higher. This is a specific service example, not a reverse-pickup rate card for all carriers. Compare combined and separate parcels using your own contracted terms instead of assuming a fixed consolidation saving.</p>
+<h2 id="item-51">Warehouse Routing Based on Recovery Value and Capacity</h2>
+<p>Warehouse routing should select a facility that can process the item and support its next use. <strong>The nearest warehouse may need another transfer</strong> if it lacks inspection equipment, saleable-stock access or demand for the returned SKU.</p>
+<p>Estimate freight, receiving cost, queue time, recovery value and any onward movement for each feasible destination. The table below is a decision aid, not a prescribed network design or a restocking-time promise.</p>
+<h3 id="item-54">Match Return Condition to Warehouse Capabilities</h3>
+<p>Keep uncertain-condition items quarantined until the appropriate inspection is complete. A customer photograph may support triage without establishing that an item is safe or ready for resale.</p>
+<div class="kb-main-image-wrapper">
+<img alt="Warehouse routing checks for returned inventory" loading="lazy" src="assets/blog-image-9.png"/>
+</div>
+<p>Warehouse routing checks for returned inventory</p>
+<p>Pragma’s <a class="kb-body-link" href="https://www.bepragma.ai/blogs/sku-level-return-policy-free-returns">SKU-level return policy guide</a> explores how product characteristics and recoverability affect return decisions. Use those distinctions to set routing rules, rather than applying one destination to every category.</p>
+<div class="kb-main-image-wrapper">
+<img alt="Warehouse routing decisions for ecommerce returns" loading="lazy" src="assets/blog-image-10.png"/>
+</div>
+<p>Warehouse routing decisions for ecommerce returns</p>
+<h3 id="item-61">Track Time to Saleable Inventory Across the Whole Route</h3>
+<p>For this guide, time to saleable inventory means elapsed time from courier collection to inspected stock becoming available for sale. Record collection, warehouse arrival, inspection completion and inventory activation separately.</p>
+<p>This shows whether delay comes from transport, receiving or system updates. Track repair and disposal outcomes separately so faster closure of unsaleable returns does not appear as faster restocking. Measure regional performance before promising shorter customer refund or exchange timelines.</p>
+<h2 id="item-65">Return Resolution Choices That Protect Recovery Economics</h2>
+<p>Resolve the customer’s request while deciding whether physical recovery is worthwhile. Refund eligibility, item recovery and abuse review are related decisions, but a low-value item or frequent-return history should not automatically determine all three.</p>
+<p>Use clear policies and an escalation path for disputed cases. Pragma’s explanation of <a class="kb-body-link" href="https://www.bepragma.ai/blogs/replacement-vs-exchanges-vs-refunds">refunds, exchanges and replacements</a> provides the customer-resolution distinctions; the financial comparison below focuses on incremental recovery costs.</p>
+<h3 id="item-68">Compare Returnless Refunds With Expected Recovery Value</h3>
+<p>Consider a hypothetical item whose expected sale or salvage proceeds, after selling costs, are ₹90. If collecting and preparing it costs another ₹120, physical recovery has an expected shortfall of ₹30. A returnless resolution may be worth considering, subject to the applicable policy, evidence and safe handling requirements.</p>
+<p>Use <strong>expected net recovery value</strong>, rather than the original manufacturing cost, for this comparison. Exclude sunk costs common to both choices. Include any difference in refunds, credits, disposal or replacement costs, and avoid deducting the same recovery loss twice.</p>
+<p>Media uploads can assist review, but do not prove automated defect recognition. Use proportionate checks and manual escalation when evidence is unclear; a first purchase or high return count alone is insufficient to establish abuse.</p>
+<h3 id="item-72">Evaluate Exchanges and Store Credit After Fulfilment Costs</h3>
+<p>An exchange can preserve a customer relationship, while store credit can defer a cash refund when the customer accepts it. Compare the complete resolution cost, including replacement stock, dispatch, incentives and support.</p>
+<p>For example, offering ₹1,100 credit instead of a ₹1,000 refund creates an additional ₹100 face-value incentive and a future redemption obligation. This hypothetical offer does not establish retained accounting revenue or improved profit. Let finance assess the treatment and measure redemption economics before expanding the incentive.</p>
+<h2 id="item-76">How Pragma RMS Supports Reverse Logistics Cost Control</h2>
+<p><a class="kb-body-link" href="https://www.bepragma.ai/product/rms">Pragma Return Management System (RMS)</a> connects return rules with reverse-shipment workflows. Its configurable controls can support the cost and routing decisions described here, while results depend on carrier contracts, warehouse operations and implementation.</p>
+<h3 id="item-78">Return Shipping Optimisation With Configurable Routing</h3>
+<p>Pragma RMS helps optimise reverse logistics through flexible, rules-based shipping tools:</p>
+<ul>
+<li><strong>Automated Courier Allocation:</strong> Assigns shipments based on pincode serviceability and performance.</li>
+<li><strong>Dynamic Warehouse Mapping:</strong> Routes returned items to the nearest, original source, or custom fulfilment center.</li>
+<li><strong>Streamlined AWB Workflows:</strong> Supports automated reverse AWBs and multi-item consolidation under a single AWB.</li>
+</ul>
+<p><strong>Extensive Integration Coverage:</strong> Connects with <strong>over 65 courier partners</strong> across forward, return, and exchange logistics network operations.</p>
+<h3 id="item-84">Return Policy Controls and Media Based QC</h3>
+<p>Pragma RMS provides key governance and automation capabilities to keep return management efficient and secure:</p>
+<ul>
+<li><strong>Granular Policy Configurations:</strong> Set up custom return windows, SKU-level eligibility, and nested return reason trees.</li>
+<li><strong>Media-Based Quality Control:</strong> Require photo or video evidence before approving return requests to verify item conditions.</li>
+<li><strong>NPR &amp; Communication Management:</strong> Actively manage non-pickup reports and coordinate customer re-attempt communications.</li>
+</ul>
+<p><strong>System Sync &amp; Orchestration:</strong> Enable two-way synchronization with Order Management Systems (OMS) and Warehouse Management Systems (WMS).</p>
+<h2 id="item-91">To Wrap It Up</h2>
+<p>Start reverse logistics cost control with one return cohort and a consistent cost definition. Use return shipping optimisation and warehouse routing to address the largest avoidable expense, then check whether the resulting recovery benefit covers the extra costs.</p>
+<p>Run a comparable pilot before expanding the change. Review pickup completion, inspected recovery value, time to saleable stock and customer resolution together. A route earns wider adoption when those observed results support its economics, rather than when a model alone predicts a saving.</p>
+<div class="kb-main-image-wrapper">
+<img alt="Blog author Hari Prasaath" loading="lazy" src="assets/blog-image-11.png"/>
+</div>
+<div class="kb-main-image-wrapper">
+<img alt="Pragma D2C Operating System for Indian Ecommerce Brands" loading="lazy" src="assets/blog-image-12.gif"/>
+</div>
+<p>Pragma D2C Operating System for Indian Ecommerce Brands</p>
+<h2 id="item-98">FAQs (Frequently Asked Questions On Reverse Logistics Cost Optimisation for Scaling D2C Brands)</h2>
+<h3 id="item-99">1. How should a D2C brand calculate reverse logistics cost?</h3>
+<p>Define the unit first, then add freight, chargeable retries, handling, packaging and relevant inventory recovery losses. Use contracted charges and observed operating data; the illustrative figures in this guide are not industry averages.</p>
+<h3 id="item-101">2. When does return shipping optimisation justify its additional cost?</h3>
+<p>It is worthwhile when realised benefits across eligible returns exceed additional variable and fixed costs. Compare similar return cohorts and distinguish lower cash expenses from released labour capacity or estimated recovery benefits.</p>
+<h3 id="item-103">3. Should warehouse routing always choose the nearest hub?</h3>
+<p>No. The hub must have suitable inspection capability, capacity, stock-system access and demand for the item. Include any onward transfer before comparing a regional route with central processing.</p>
+<h3 id="item-105">4. How does cost modelling handle repeated failed pickups?</h3>
+<p>Multiply expected chargeable failed attempts per return by the contracted fee per attempt. Use attempt counts rather than a failed-request percentage when the same request can incur several billed retries.</p>
+<h3 id="item-107">5. Does putting several return items under one AWB always save money?</h3>
+<p>No. A combined parcel can move into a higher billed-weight slab or need different packaging. Compare the complete contracted cost of combined and separate shipments, including destination and item-handling constraints.</p>
+<h3 id="item-109">6. When is a returnless refund worth considering?</h3>
+<p>Consider it when expected net recovery proceeds do not cover incremental collection and processing costs, after comparing other resolution costs. Apply the relevant policy, evidence checks and an escalation route for unclear cases.</p>
+<h3 id="item-111">7. Does Pragma RMS automatically verify defects from customer photos?</h3>
+<p>Pragma RMS supports photo and video uploads for media-based QC. That capability alone does not establish automated SKU recognition or defect verification; confirm any additional automation separately before relying on it.</p>
+<div class="kb-highlight-box" id="item-cta">
 <h2 class="kb-highlight-title">Reverse Logistics Cost Control With Pragma RMS</h2>
-<div class="kb-highlight-text"><p>Pragma RMS supports configurable return eligibility, reverse AWB workflows, courier allocation, warehouse mapping and media uploads for QC. Pragma reports 65+ courier integrations across forward, return and exchange flows. This is connection coverage, not a guaranteed pickup network for every location or evidence of a particular savings outcome.</p></div>
+<div class="kb-highlight-text">
+<p>Pragma RMS supports configurable return eligibility, reverse AWB workflows, courier allocation, warehouse mapping and media uploads for QC. Pragma reports 65+ courier integrations across forward, return and exchange flows. This is connection coverage, not a guaranteed pickup network for every location or evidence of a particular savings outcome.</p>
+</div>
 <div class="kb-highlight-footer">
 <span class="btn-light-blue">65+ courier integrations</span>
 <a class="btn-outline-blue" href="https://www.bepragma.ai/product/rms" rel="noopener noreferrer" target="_blank">Explore Pragma RMS</a>
 </div>
-</div></div><div class="rl-mobile-sidebar"><div class="kb-person-cta"><div class="kb-person-image-wrapper"><img src="https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6a856ac3796820f3bb2a27d1_youtube-cta.png" alt="Custom CTA"></div><a class="cta-button" style="display:block" href="https://www.bepragma.ai/#wf-form-bepragma_form">Custom CTA</a></div><div class="kb-tags-container"><a class="kb-tag " href="/tags/reverse-logistics">Reverse Logistics</a><a class="kb-tag tag-green" href="/tags/return-pickups">Return Pickups</a><a class="kb-tag " href="/tags/courier-selection">Courier Selection</a></div></div><div class="kb-tags-container"><a class="kb-tag " href="/tags/reverse-logistics-costs">Reverse Logistics Costs</a><a class="kb-tag tag-green" href="/tags/return-pickup-scheduling">Return Pickup Scheduling</a><a class="kb-tag " href="/tags/courier-performance">Courier Performance</a><a class="kb-tag tag-green" href="/tags/return-inspection">Return Inspection</a><a class="kb-tag " href="/tags/inventory-restocking">Inventory Restocking</a><a class="kb-tag tag-green" href="/tags/return-processing-time">Return Processing Time</a></div></main><aside class="kb-sidebar-right"><div class="kb-person-cta"><div class="kb-person-image-wrapper"><img src="https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6a856ac3796820f3bb2a27d1_youtube-cta.png" alt="Custom CTA"></div><a class="cta-button" style="display:block" href="https://www.bepragma.ai/#wf-form-bepragma_form">Custom CTA</a></div><div class="kb-tags-container"><a class="kb-tag " href="/tags/reverse-logistics">Reverse Logistics</a><a class="kb-tag tag-green" href="/tags/return-pickups">Return Pickups</a><a class="kb-tag " href="/tags/courier-selection">Courier Selection</a></div></aside></div></div><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1. How should a D2C brand calculate reverse logistics cost?", "acceptedAnswer": {"@type": "Answer", "text": "Define the unit first, then add freight, chargeable retries, handling, packaging and relevant inventory recovery losses. Use contracted charges and observed operating data; the illustrative figures in this guide are not industry averages."}}, {"@type": "Question", "name": "2. When does return shipping optimisation justify its additional cost?", "acceptedAnswer": {"@type": "Answer", "text": "It is worthwhile when realised benefits across eligible returns exceed additional variable and fixed costs. Compare similar return cohorts and distinguish lower cash expenses from released labour capacity or estimated recovery benefits."}}, {"@type": "Question", "name": "3. Should warehouse routing always choose the nearest hub?", "acceptedAnswer": {"@type": "Answer", "text": "No. The hub must have suitable inspection capability, capacity, stock-system access and demand for the item. Include any onward transfer before comparing a regional route with central processing."}}, {"@type": "Question", "name": "4. How does cost modelling handle repeated failed pickups?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply expected chargeable failed attempts per return by the contracted fee per attempt. Use attempt counts rather than a failed-request percentage when the same request can incur several billed retries."}}, {"@type": "Question", "name": "5. Does putting several return items under one AWB always save money?", "acceptedAnswer": {"@type": "Answer", "text": "No. A combined parcel can move into a higher billed-weight slab or need different packaging. Compare the complete contracted cost of combined and separate shipments, including destination and item-handling constraints."}}, {"@type": "Question", "name": "6. When is a returnless refund worth considering?", "acceptedAnswer": {"@type": "Answer", "text": "Consider it when expected net recovery proceeds do not cover incremental collection and processing costs, after comparing other resolution costs. Apply the relevant policy, evidence checks and an escalation route for unclear cases."}}, {"@type": "Question", "name": "7. Does Pragma RMS automatically verify defects from customer photos?", "acceptedAnswer": {"@type": "Answer", "text": "Pragma RMS supports photo and video uploads for media-based QC. That capability alone does not establish automated SKU recognition or defect verification; confirm any additional automation separately before relying on it."}}]}</script><script>(()=>{const r=document.getElementById('reverse-logistics-blog');if(!r)return;const b=r.querySelector('.js-kb-toc-toggle');function toggle(v){b.classList.toggle('active',v);b.setAttribute('aria-expanded',String(v))}b.addEventListener('click',()=>toggle(!b.classList.contains('active')));r.querySelectorAll('.kb-contents-list a').forEach(a=>a.addEventListener('click',()=>toggle(false)));r.querySelectorAll('.js-ai-summarise').forEach(a=>a.href=a.dataset.base+'?q='+encodeURIComponent('Summarise this article: '+location.href.split('#')[0]));const hs=[...r.querySelectorAll('.kb-article-body h2[id],.kb-article-body h3[id],.kb-article-body h4[id]')];function spy(){let h=hs[0];for(const x of hs){if(x.getBoundingClientRect().top<=140)h=x}r.querySelectorAll('.kb-contents-list a').forEach(a=>a.classList.toggle('active',a.hash==='#'+h?.id))}window.addEventListener('scroll',spy,{passive:true});spy()})();</script>
+</div>
+</div>
+<div class="rl-mobile-sidebar">
+<div class="kb-person-cta">
+<div class="kb-person-image-wrapper">
+<img alt="Custom CTA" src="https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6a856ac3796820f3bb2a27d1_youtube-cta.png"/>
+</div><a class="cta-button" href="https://www.bepragma.ai/#wf-form-bepragma_form" style="display:block">Custom CTA</a>
+</div>
+<div class="kb-tags-container"><a class="kb-tag" href="/tags/reverse-logistics">Reverse Logistics</a><a class="kb-tag tag-green" href="/tags/return-pickups">Return Pickups</a><a class="kb-tag" href="/tags/courier-selection">Courier Selection</a>
+</div>
+</div>
+<div class="kb-tags-container"><a class="kb-tag" href="/tags/reverse-logistics-costs">Reverse Logistics Costs</a><a class="kb-tag tag-green" href="/tags/return-pickup-scheduling">Return Pickup Scheduling</a><a class="kb-tag" href="/tags/courier-performance">Courier Performance</a><a class="kb-tag tag-green" href="/tags/return-inspection">Return Inspection</a><a class="kb-tag" href="/tags/inventory-restocking">Inventory Restocking</a><a class="kb-tag tag-green" href="/tags/return-processing-time">Return Processing Time</a>
+</div></main>
+<aside class="kb-sidebar-right">
+<div class="kb-person-cta">
+<div class="kb-person-image-wrapper">
+<img alt="Custom CTA" src="https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6a856ac3796820f3bb2a27d1_youtube-cta.png"/>
+</div><a class="cta-button" href="https://www.bepragma.ai/#wf-form-bepragma_form" style="display:block">Custom CTA</a>
+</div>
+<div class="kb-tags-container"><a class="kb-tag" href="/tags/reverse-logistics">Reverse Logistics</a><a class="kb-tag tag-green" href="/tags/return-pickups">Return Pickups</a><a class="kb-tag" href="/tags/courier-selection">Courier Selection</a>
+</div>
+</aside>
+</div>
+</div><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "1. How should a D2C brand calculate reverse logistics cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Define the unit first, then add freight, chargeable retries, handling, packaging and relevant inventory recovery losses. Use contracted charges and observed operating data; the illustrative figures in this guide are not industry averages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2. When does return shipping optimisation justify its additional cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is worthwhile when realised benefits across eligible returns exceed additional variable and fixed costs. Compare similar return cohorts and distinguish lower cash expenses from released labour capacity or estimated recovery benefits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "3. Should warehouse routing always choose the nearest hub?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The hub must have suitable inspection capability, capacity, stock-system access and demand for the item. Include any onward transfer before comparing a regional route with central processing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "4. How does cost modelling handle repeated failed pickups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply expected chargeable failed attempts per return by the contracted fee per attempt. Use attempt counts rather than a failed-request percentage when the same request can incur several billed retries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "5. Does putting several return items under one AWB always save money?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A combined parcel can move into a higher billed-weight slab or need different packaging. Compare the complete contracted cost of combined and separate shipments, including destination and item-handling constraints."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "6. When is a returnless refund worth considering?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consider it when expected net recovery proceeds do not cover incremental collection and processing costs, after comparing other resolution costs. Apply the relevant policy, evidence checks and an escalation route for unclear cases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7. Does Pragma RMS automatically verify defects from customer photos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pragma RMS supports photo and video uploads for media-based QC. That capability alone does not establish automated SKU recognition or defect verification; confirm any additional automation separately before relying on it."
+      }
+    }
+  ]
+}
+</script><script>
+(()=>{const r=document.getElementById('reverse-logistics-blog');
+if(!r)return;
+const b=r.querySelector('.js-kb-toc-toggle');
+function toggle(v){b.classList.toggle('active',v);
+b.setAttribute('aria-expanded',String(v))}b.addEventListener('click',()=>toggle(!b.classList.contains('active')));
+r.querySelectorAll('.kb-contents-list a').forEach(a=>a.addEventListener('click',()=>toggle(false)));
+r.querySelectorAll('.js-ai-summarise').forEach(a=>a.href=a.dataset.base+'?q='+encodeURIComponent('Summarise this article: '+location.href.split('#')[0]));
+const hs=[...r.querySelectorAll('.kb-article-body h2[id],.kb-article-body h3[id],.kb-article-body h4[id]')];
+function spy(){let h=hs[0];
+for(const x of hs){if(x.getBoundingClientRect().top<=140)h=x}r.querySelectorAll('.kb-contents-list a').forEach(a=>a.classList.toggle('active',a.hash==='#'+h?.id))}window.addEventListener('scroll',spy,{passive:true});
+spy()})();
+
+</script>
+</body>
+</html>
