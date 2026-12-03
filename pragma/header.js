@@ -155,19 +155,19 @@ function initHeader() {
             if (currentFrame < frames.length) {
               shipAxisImg.src = frames[currentFrame];
               currentFrame++;
-              AnimationTimer = setTimeout(nextFrame, 100);
+              shipAxisAnimationTimer = setTimeout(nextFrame, 100);
             }
           }
           
           nextFrame();
         }
 
-        function resetImage() {
-          if (AnimationTimer) {
-            clearTimeout(AnimationTimer);
-            AnimationTimer = null;
+        function resetShipAxisImage() {
+          if (shipAxisAnimationTimer) {
+            clearTimeout(shipAxisAnimationTimer);
+            shipAxisAnimationTimer = null;
           }
-          const Img = document.querySelector("#tab-shipaxis .product-icon-box img");
+          const shipAxisImg = document.querySelector("#tab-shipaxis .product-icon-box img");
           if (shipAxisImg) {
             shipAxisImg.src = "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6af6c0ed85fcdc91c6bd4790_shipaxia-static.svg";
           }
