@@ -612,10 +612,10 @@ function initHeader() {
       // Dynamic Rotating Case Studies Slider in Resources Dropdown
         const featuredCaseStudies = [
           {
-            logo: "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6b320d2eecd6dfff41cbdb82_Urban-Monkey-Logo-120x80.webp",
+            logo: "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6b338cf0f14ba165caec3ad7_anahata-cs%20nav.svg",
             // logo: "assets/images/navbar/emami.svg",
             alt: "Gargi",
-            text: "27% More Anonymous Visitors Converted"
+            text: "Pragma Journey Management System (JMS) & Anahata Organic"
           },
           {
             logo: "https://picsum.photos/120/80?random=1",
