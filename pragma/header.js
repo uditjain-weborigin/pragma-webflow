@@ -614,46 +614,38 @@ function initHeader() {
           {
             logo: "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6b338cf0f14ba165caec3ad7_anahata-cs%20nav.svg",
             // logo: "assets/images/navbar/emami.svg",
-            alt: "Gargi",
+            alt: "Anahata",
             text: "Pragma Journey Management System (JMS) & Anahata Organic"
           },
           {
-            logo: "https://picsum.photos/120/80?random=1",
-            // logo: "assets/images/navbar/neeman's logo.svg",
-            logoMobile: "assets/images/navbar/neemans_mobile.svg",
-            alt: "Theater.xyz",
-            text: "50% Faster Support Resolution with Context-Aware AI"
-          },
-          {
-            logo: "https://picsum.photos/120/80?random=1",
-            // logo: "assets/images/navbar/house_of_gulab.svg",
+            logo: "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6b338e43ba4c519f99f740ea_xyxx-cs%20nav.svg",
             alt: "XYXX",
-            text: "27% Fewer Payment Drop-Offs with Payment Intelligence"
+            text: "Pragma RTO Suite & XYXX"
           },
           {
-            logo: "https://picsum.photos/120/80?random=1",
-            alt: "Baidyanath",
-            text: "Baidyanath saw decrease in repeat enquiries by 40% in 45days"
+            logo: "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6b338e7bd3e4569dfe9d3ece_flo-cs%20nav.svg",
+            alt: "Flo",
+            text: "Pragma Return Management System (RMS) & Flo Mattress"
           },
           {
-            logo: "https://picsum.photos/120/80?random=1",
-            alt: "The House of Rare",
-            text: "₹2.9Cr Revenue Retained Through Smarter Returns"
-          },
-          {
-            logo: "https://picsum.photos/120/80?random=1",
-            alt: "Emami",
-            text: "₹1.5Cr+ COD Losses Prevented with AI-Driven RTO Intelligence"
-          },
-          {
-            logo: "https://picsum.photos/120/80?random=1",
+            logo: "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6b338ec1ba4c519f99f752fe_theater-cs%20nav.svg",
             alt: "Theater.xyz",
-            text: "93% Faster First Responses Across 6 Customer Channels"
+            text: "Pragma WhatsApp Business Suite & Theater.xyz"
           },
           {
-            logo: "https://picsum.photos/120/80?random=1",
-            alt: "Sesa",
-            text: "15–21X WhatsApp ROAS Through Personalised Automation"
+            logo: "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6b338e43ba4c519f99f740ea_xyxx-cs%20nav.svg",
+            alt: "XYXX",
+            text: "Pragma Halo Ai Copilot & XYXX"
+          },
+          {
+            logo: "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6b338f2bc9c65cdf3bad79a1_mufti-cs%20nav.svg",
+            alt: "Mufti",
+            text: "Pragma Omnichannel CRM & Mufti"
+          },
+          {
+            logo: "https://cdn.prod.website-files.com/6288d1846d725b411f357c9c/6b338ec1ba4c519f99f752fe_theater-cs%20nav.svg",
+            alt: "1Checkout",
+            text: "1Checkout by Pragma & Faces Canada"
           }
         ];
 
